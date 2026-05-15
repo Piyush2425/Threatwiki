@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ThreatWiki Ingestion Pipeline Dashboard</title>
+    <style>
+        :root {
+            --bg: #0f172a; --panel: #1e293b; --border: #334155;
+            --text: #e2e8f0; --muted: #94a3b8; --green: #10b981;
+            --blue: #3b82f6; --red: #ef4444; 
+        }
+        body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); padding: 20px; display: flex; flex-direction: column; height: 100vh; margin: 0; box-sizing: border-box; }
+        .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+        .dashboard { display: flex; flex: 1; gap: 20px; overflow: hidden; }
+        .pane { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+        .pane-header { padding: 15px; border-bottom: 1px solid var(--border); font-weight: bold; display: flex; justify-content: space-between; }
+        .scrollable { flex: 1; overflow-y: auto; padding: 15px; }
+        .actor-item { padding: 10px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+        .actor-item:last-child { border-bottom: none; }
+        .btn { background: var(--blue); color: white; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer; }
+        .btn:hover { opacity: 0.9; }
+        .btn-auto { background: var(--green); }
+        .terminal { font-family: 'Consolas', 'Courier New', monospace; font-size: 0.9em; line-height: 1.5; color: #a7f3d0; white-space: pre-wrap; margin: 0; }
+        .status-badge { font-size: 0.8em; padding: 2px 6px; border-radius: 4px; background: var(--border); }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>ThreatWiki: Dual-Mode Ingestion Pipeline</h1>
+        <a href="/" style="color:var(--text)">Back to Wiki</a>
+    </div>
+
+    <div class="dashboard">
+        <!-- PANE 1: Actor List -->
+        <div class="pane">
+            <div class="pane-header">
+                <span>Raw Actors (503)</span>
+                <button class="btn btn-auto" onclick="startAuto()">🚀 Start Automatic</button>
+            </div>
+            <div class="scrollable" id="actorList">
+                <div style="text-align:center; padding: 20px; color:var(--muted)">Loading raw threat actors...</div>
+            </div>
+        </div>
+
+        <!-- PANE 2: Agent Transparency Terminal -->
+        <div class="pane">
+            <div class="pane-header">
+                <span>Agent Transparency (Live Pipeline)</span>
+                <span id="currentProcess" style="color:var(--green)">Idle</span>
+            </div>
+            <div class="scrollable" id="terminalBox" style="background:#000;">
+                <pre class="terminal" id="terminalContent">Ready for ingestion orders...</pre>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let actors = [];
+        let autoMode = false;
+        
+        // Fetch raw uningested/ingested status
+        async function fetchActors() {
+            try {
+                // Fetch the definitive list of 503 raw actors from JSON parsing
+                const rawRes = await fetch('/api/admin/raw-actors').then(r => r.json());
+                
+                // Demo rendering
+                const list = document.getElementById('actorList');
+                list.innerHTML = rawRes.map(a => `
+                    <div class="actor-item">
+                        <span>${a.id} - <strong>${a.primary_name}</strong></span>
+                        <div>
+                            <span class="status-badge" id="status-${a.id}" style="background: ${a.is_ingested ? 'var(--green)' : 'var(--border)'}">${a.is_ingested ? 'Ingested' : 'Pending'}</span>
+                            <button class="btn" onclick="ingestManual('${a.id}')">Process Manual</button>
+                        </div>
+                    </div>
+                `).join('');
+                
+                // Track IDs for loop
+                actors = rawRes.map(a => a.id);
+            } catch(e) {
+                document.getElementById('actorList').innerHTML = `<div style="color:var(--red)">Failed to load data: ${e.message}</div>`;
+            }
+        }
+
+        async function ingestManual(actorId) {
+            autoMode = false;
+            await runPipeline(actorId);
+        }
+
+        async function startAuto() {
+            autoMode = true;
+            for (let actorId of actors) {
+                if (!autoMode) break; // Allow stopping
+                await runPipeline(actorId);
+            }
+        }
+
+        function runPipeline(actorId) {
+            return new Promise((resolve) => {
+                document.getElementById('currentProcess').innerText = `Syncing ${actorId}...`;
+                document.getElementById(`status-${actorId}`).innerText = 'Processing...';
+                document.getElementById(`status-${actorId}`).style.background = 'var(--blue)';
+                
+                const term = document.getElementById('terminalContent');
+                term.textContent += `\n\n> Triggering Agent LLM Pipeline for ${actorId}...\n`;
+                scrollTerm();
+
+                // Open SSE
+                const es = new EventSource(`/api/admin/sse-ingest/${actorId}`);
+                
+                es.onmessage = function(event) {
+                    const data = JSON.parse(event.data);
+                    term.textContent += data.log + '\n';
+                    scrollTerm();
+                    
+                    if (data.log.includes("Finished:") || data.log.includes("Failed:")) {
+                        es.close();
+                        const success = data.log.includes("Finished:");
+                        document.getElementById(`status-${actorId}`).innerText = success ? 'Done' : 'Failed';
+                        document.getElementById(`status-${actorId}`).style.background = success ? 'var(--green)' : 'var(--red)';
+                        document.getElementById('currentProcess').innerText = 'Idle';
+                        resolve();
+                    }
+                };
+                
+                es.onerror = function(err) {
+                    es.close();
+                    resolve();
+                };
+            });
+        }
+        
+        function scrollTerm() {
+            const box = document.getElementById('terminalBox');
+            box.scrollTop = box.scrollHeight;
+        }
+
+        fetchActors();
+    </script>
+</body>
+</html>

@@ -11,7 +11,8 @@ from datetime import datetime
 
 from ingestion.normalizer import Normalizer
 from storage.db import Database
-from llm.extractor import Extractor
+from ingestion.llm_router.router import LLMRouter
+from wiki.markdown_renderer import MarkdownRenderer
 from wiki.file_writer import FileWriter
 from wiki.updater import Updater
 from wiki.conflict_checker import ConflictChecker
@@ -40,30 +41,37 @@ class Pipeline:
     def __init__(self):
         self.normalizer = Normalizer()
         self.db = Database()
-        self.extractor = Extractor()
+        self.router = LLMRouter()
         self.file_writer = FileWriter()
         self.updater = Updater()
         self.conflict_checker = ConflictChecker()
 
-    def ingest_actor(self, actor_id: str, force: bool = False) -> IngestResult:
+    def ingest_actor(self, actor_id: str, force: bool = False, emit_callback=None) -> IngestResult:
         """
         Ingest a single actor through the 7-step pipeline.
         
         Args:
             actor_id: Group ID or ETDA-{uuid}
             force: Skip staleness check and re-ingest
+            emit_callback: Optional callable for step-by-step UI updates
             
         Returns:
             IngestResult with status and statistics
         """
         start_time = time.time()
+        
+        def emit(msg: str):
+            if emit_callback:
+                emit_callback(msg)
 
         try:
             # STEP 1: Read
             logger.info(f"[1/7] Reading actor {actor_id}")
+            emit(f"[1/7] Reading actor {actor_id}")
             resolved_actor_id = self._resolve_actor_id(actor_id)
             unified_actor = self.normalizer.get_actor(resolved_actor_id)
             if not unified_actor:
+                emit(f"\u274c Actor {actor_id} not found in normalized data.")
                 return IngestResult(
                     actor_id=actor_id,
                     actor_name="Unknown",
@@ -73,6 +81,7 @@ class Pipeline:
                 )
 
             actor_name = unified_actor.get("primary_name", resolved_actor_id)
+            emit(f"\u2714\ufe0f Actor {actor_name} loaded.")
 
             # Check if skip needed
             existing = self.db.get_actor(resolved_actor_id)
@@ -82,6 +91,7 @@ class Pipeline:
                 if db_updated and mitre_modified:
                     if mitre_modified <= db_updated[:4]:  # Compare years
                         logger.info(f"Skipping {actor_name} (not modified)")
+                        emit(f"\u23e9 Skipping {actor_name}: already up to date.")
                         return IngestResult(
                             actor_id=resolved_actor_id,
                             actor_name=actor_name,
@@ -89,15 +99,36 @@ class Pipeline:
                             duration_seconds=time.time() - start_time,
                         )
 
-            # STEP 2: Extract Metadata
-            logger.info(f"[2/7] Extracting metadata for {actor_name}")
-            metadata = self.extractor.extract_metadata(unified_actor)
+            # STEP 2: Extract Metadata & Route
+            logger.info(f"[2/7] Analyzing and routing {actor_name}")
+            emit(f"[2/7] Sending {actor_name} data to LLM Router for analysis...")
+            plan = self.router.analyze_and_route(unified_actor)
+
+            # Check if internal record tells us to abort/ignore
+            if plan.internal_record.action == "ignore":
+                 logger.info(f"LLM decided to ignore {actor_name}. Reason: {plan.internal_record.reasoning}")
+                 emit(f"\u26a0\ufe0f Agent rejected ingestion: {plan.internal_record.reasoning}")
+                 return IngestResult(
+                    actor_id=resolved_actor_id,
+                    actor_name=actor_name,
+                    status="skipped",
+                    duration_seconds=time.time() - start_time,
+                 )
 
             # STEP 3: Write Article
             logger.info(f"[3/7] Writing article for {actor_name}")
-            article_context = {**unified_actor, **metadata.__dict__}
-            article_content = self.extractor.generate_article(actor_name, article_context)
+            article_content = MarkdownRenderer.render_actor(plan.public_record)
             article_path = self.file_writer.write_actor_article(actor_name, article_content)
+
+            # Build metadata compat format for downstream
+            # (We mock the structure Extractor used to return to satisfy down streams, or update them in next step)
+            metadata = type("MockMeta", (), {
+                "sophistication_level": 3,
+                "attribution_confidence": plan.internal_record.confidence,
+                "tags": [],
+                "summary_one_liner": plan.public_record.summary,
+                "data_gaps": plan.internal_record.warnings
+            })()
 
             # STEP 4: Update Technique + Tool Pages
             logger.info(f"[4/7] Updating technique/tool pages")

@@ -247,6 +247,50 @@
             padding: 2rem;
             color: var(--muted);
         }
+        
+        /* Interactive Chat Ingest Styles */
+        .chat-ingest-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+            padding: 15px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+        }
+        .chat-input {
+            width: 100%;
+            height: 100px;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            color: var(--text);
+            padding: 10px;
+            font-family: inherit;
+        }
+        .chat-submit {
+            background: var(--green);
+            color: var(--bg);
+            border: none;
+            padding: 8px 16px;
+            font-weight: bold;
+            cursor: pointer;
+            align-self: flex-end;
+            border-radius: 4px;
+        }
+        .chat-submit:hover {
+            background: #00c853;
+        }
+        .chat-response {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            padding: 10px;
+            min-height: 50px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.9em;
+            color: var(--green);
+            white-space: pre-wrap;
+        }
 
         .empty {
             text-align: center;
@@ -289,6 +333,8 @@
                 <button class="filter-btn" data-filter="iran">🇮🇷 Iran</button>
                 <button class="filter-btn" data-filter="dprk">🇰🇵 DPRK</button>
                 <button class="filter-btn" data-filter="unknown">❓ Unknown</button>
+                <hr style="margin: 10px 0; border: none; border-top: 1px solid var(--border);">
+                <button class="filter-btn" style="color: var(--green); border-color: var(--green);" id="showIngestBtn">+ Threat Intel Chat</button>
             </div>
             <ul class="actor-list" id="actorList"></ul>
         </div>
@@ -322,12 +368,68 @@
             });
 
             document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.id === 'showIngestBtn') return;
                 btn.addEventListener('click', (e) => {
                     document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
                     e.target.classList.add('active');
                     currentFilter = e.target.getAttribute('data-filter');
                     renderActorList();
                 });
+            });
+
+            document.getElementById('showIngestBtn').addEventListener('click', showIngestChat);
+        }
+
+        function showIngestChat() {
+            const content = document.getElementById('content');
+            content.innerHTML = `
+                <div class="article">
+                    <h1>🧠 Threat Intel Ingestion Chat</h1>
+                    <p>Paste raw threat intelligence text below. The AI will extract TTPs, identify the threat actor, and automatically save the records.</p>
+                    
+                    <div class="chat-ingest-container">
+                        <textarea class="chat-input" id="chatInput" placeholder="Paste report paragraph here (e.g., 'UNC2452 used SUNBURST to backdoor SolarWinds...')"></textarea>
+                        <button class="chat-submit" id="chatSubmit">Process Intel</button>
+                        <div class="chat-response" id="chatResponse" style="display: none;"></div>
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('chatSubmit').addEventListener('click', async () => {
+                const input = document.getElementById('chatInput').value.trim();
+                if (!input) return;
+
+                const responseEl = document.getElementById('chatResponse');
+                const submitBtn = document.getElementById('chatSubmit');
+                
+                responseEl.style.display = 'block';
+                responseEl.textContent = 'Processing with LLM... Please wait.';
+                submitBtn.disabled = true;
+
+                try {
+                    const res = await fetch(`${API_BASE}/chat-ingest`, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ raw_text: input })
+                    });
+                    
+                    if (!res.ok) throw new Error('API request failed');
+                    
+                    const data = await res.json();
+                    
+                    // Display internal reasoning to the user
+                    responseEl.textContent = `Processing Complete.\n\nReasoning:\n${data.bot_response}`;
+                    
+                    // Clear input
+                    document.getElementById('chatInput').value = '';
+                    
+                    // Refresh actor list
+                    await loadActors();
+                } catch (err) {
+                    responseEl.textContent = `Error: ${err.message}`;
+                } finally {
+                    submitBtn.disabled = false;
+                }
             });
         }
 

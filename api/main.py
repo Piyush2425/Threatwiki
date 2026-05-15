@@ -9,7 +9,9 @@ from datetime import datetime
 
 from fastapi import FastAPI, BackgroundTasks, Query
 from fastapi.staticfiles import StaticFiles
+from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
+import json
 
 from storage.db import Database
 from wiki.pipeline import Pipeline
@@ -87,7 +89,7 @@ def get_actors(
     motivation: Optional[str] = None,
     tag: Optional[str] = None,
     page: int = Query(1, ge=1),
-    limit: int = Query(50, ge=1, le=500),
+    limit: int = Query(50, ge=1, le=1000),
 ):
     """Get paginated actor list with optional filters."""
     offset = (page - 1) * limit
@@ -284,6 +286,24 @@ def ingest_single(actor_id: str, force: bool = False, background_tasks: Backgrou
     return {"status": "ingestion_started", "actor_id": actor_id}
 
 
+@app.get("/api/admin/raw-actors")
+def get_raw_actors():
+    """Get all 503 raw normalized actors before ingestion."""
+    from ingestion.normalizer import Normalizer
+    normalizer = Normalizer()
+    raw_dict = normalizer.normalize_all()
+    # Check which are already in DB
+    ingested_set = {a["id"] for a in db.get_all_actors(limit=1000)}
+    
+    result = []
+    for a_id, data in raw_dict.items():
+        result.append({
+            "id": a_id,
+            "primary_name": data.get("primary_name", a_id),
+            "is_ingested": a_id in ingested_set
+        })
+    return sorted(result, key=lambda x: x["primary_name"].lower())
+
 @app.post("/api/admin/ingest-all")
 def ingest_all(force: bool = False, limit: Optional[int] = None, 
                background_tasks: BackgroundTasks = None):
@@ -301,7 +321,55 @@ def ingest_all(force: bool = False, limit: Optional[int] = None,
         run_ingest()
 
     return {"status": "ingestion_started", "actors": "all"}
+@app.get("/api/admin/sse-ingest/{actor_id}")
+def sse_ingest_single(actor_id: str, force: bool = False):
+    """Trigger ingestion for a single actor and stream logs to UI transparency pane."""
+    def event_generator():
+        yield f"data: {json.dumps({'log': f'Starting ingestion for {actor_id}...'})}\n\n"
+        
+        def emit_log(msg):
+            # Write standard SSE format
+            payload = json.dumps({"log": msg})
+            return f"data: {payload}\n\n"
 
+        class StreamWrapper:
+            def __init__(self, gen):
+                self.gen = gen
+            
+            def __call__(self, msg):
+                # Unfortunately fast api generators can't easily accept callbacks this simply without queues.
+                # Instead, we will pass a callback into the modified pipeline that yields directly.
+                pass
+                
+        import queue
+        q = queue.Queue()
+        
+        def ui_callback(msg):
+            q.put(msg)
+            
+        import threading
+        def worker():
+            try:
+                res = pipeline.ingest_actor(actor_id, force=force, emit_callback=ui_callback)
+                q.put(f"__DONE__: {res.status}")
+            except Exception as e:
+                q.put(f"__ERROR__: {str(e)}")
+
+        t = threading.Thread(target=worker)
+        t.start()
+
+        while True:
+            msg = q.get()
+            if msg.startswith("__DONE__"):
+                yield f"data: {json.dumps({'log': f'🎉 Finished: {msg}'})}\n\n"
+                break
+            elif msg.startswith("__ERROR__"):
+                yield f"data: {json.dumps({'log': f'❌ Failed: {msg}'})}\n\n"
+                break
+            else:
+                yield f"data: {json.dumps({'log': msg})}\n\n"
+
+    return StreamingResponse(event_generator(), media_type="text/event-stream")
 
 @app.post("/api/admin/fetch-stix")
 def fetch_stix(force: bool = False):
@@ -314,6 +382,56 @@ def fetch_stix(force: bool = False):
     except Exception as e:
         return {"status": "error", "message": str(e)}, 500
 
+
+class ChatIngestRequest(BaseModel):
+    raw_text: str
+
+@app.post("/api/chat-ingest")
+def chat_ingest(request: ChatIngestRequest):
+    """Chatbot-like endpoint to ingest raw threat intel text."""
+    from ingestion.llm_router.router import LLMRouter
+    router = LLMRouter()
+    
+    # 1. Structure the incoming raw text
+    raw_payload = {"raw_text": request.raw_text}
+    
+    try:
+        # 2. Analyze the unstructured text directly
+        plan = router.analyze_and_route(raw_payload)
+        
+        # 3. Handle routing / saving documents
+        from wiki.markdown_renderer import MarkdownRenderer
+        from wiki.file_writer import FileWriter
+        import time
+
+        start_time = time.time()
+        
+        file_writer = FileWriter()
+        if plan.internal_record.action == "ignore":
+            pass # We do not write anything if it decides to ignore
+        else:
+            # For simplicity in this endpoint: save an actor page based on LLM's public record decision
+            article_content = MarkdownRenderer.render_actor(plan.public_record)
+            safe_name = plan.public_record.title or "Unknown_Actor"
+            file_writer.write_actor_article(safe_name, article_content)
+            
+            # Since this is a completely custom endpoint skipping DB normalization for speed right now, 
+            # we just log it in the database ingestion mock. 
+            db.log_ingestion("chat-ingest", plan.internal_record.action, plan.internal_record.source_provenance, config.OLLAMA_MODEL, time.time() - start_time, 0, 0)
+            
+        # 4. Return the internal_record reasoning string back to the user
+        return {
+            "status": "success",
+            "bot_response": plan.internal_record.reasoning,
+            "action_taken": plan.internal_record.action,
+            "entity_identified": plan.internal_record.entity_type,
+            "confidence": plan.internal_record.confidence,
+            "files_updated": plan.internal_record.route_decision
+        }
+
+    except Exception as e:
+        logger.error(f"Chat ingest failed: {e}")
+        return {"status": "error", "message": str(e)}, 500
 
 # ─── Static Files ──────────────────────────────────
 

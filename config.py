@@ -15,7 +15,7 @@ OLLAMA_BASE_URL = "http://localhost:11434"
 OLLAMA_MODEL = "llama3:8b"  # change to any Ollama model
 EXTRACT_TEMPERATURE = 0.2  # low = consistent JSON output
 ARTICLE_TEMPERATURE = 0.6  # moderate = readable prose
-OLLAMA_TIMEOUT = 60  # seconds per request
+OLLAMA_TIMEOUT = 300  # seconds per request (increased to 5 minutes for slower local machines)
 MAX_RETRIES = 3
 RETRY_BACKOFF_SECS = [2, 5, 15]
 

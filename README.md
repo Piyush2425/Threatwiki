@@ -1,336 +1,278 @@
 # ThreatWiki
 
-**Open-source, local-LLM-powered threat intelligence wiki.**
+ThreatWiki is an offline threat intelligence wiki that combines MITRE ATT&CK data, APT ETDA profiles, and optional MITRE STIX feeds into a local SQLite-backed knowledge base. It uses a local Ollama model to normalize actor records, generate readable markdown articles, detect contradictions between sources, and keep a searchable wiki on disk.
 
-Clone this repo, place your MITRE ATT&CK and APT ETDA JSON files, run one command, and browse a professional threat intelligence wiki—entirely offline, no APIs required.
+The project is designed for analysts who want a self-hosted threat intelligence workflow without cloud APIs or external SaaS dependencies. After you place the source JSON files in the data directory, ThreatWiki can ingest actors, build articles, update references, and expose the results through both a command-line interface and a FastAPI server.
 
-## Features
+## What It Does
 
-- **Automated Intelligence Fusion**: Merges MITRE ATT&CK and APT ETDA data with zero-config alias matching
-- **Local LLM Processing**: Runs Ollama models locally (no cloud APIs, no data exfiltration)
-- **Human-Readable Output**: Generates Wikipedia-style markdown articles with source attribution
-- **Full-Text Search**: SQLite FTS5 search across all actors and techniques
-- **Contradiction Detection**: Identifies and reports conflicts between data sources
-- **RESTful API**: Browse and search via JSON API
-- **Single-File Frontend**: Vanilla JS + HTML for offline browsing
+ThreatWiki:
 
-## Quick Start
+- merges MITRE ATT&CK and ETDA actor records using alias matching and normalization
+- stores curated actor, technique, software, and contradiction data in SQLite
+- generates human-readable markdown pages for actors, techniques, tools, malware, and conflict reports
+- detects mismatches between sources and records unresolved contradictions
+- exposes search, stats, actor detail, and ingestion endpoints over a REST API
+- serves a lightweight static frontend for browsing the wiki locally
 
-### 1. Prerequisites
+## How the Workflow Looks
 
-- **Python 3.9+**
-- **Ollama** (https://ollama.ai) — `ollama serve` must be running
-- **Data files** (place in `data/` directory):
-  - `mitre_attack_groups.json` — Download from MITRE CTI
-  - `threat_actor_profiles.json` — Download from APT ETDA
+Raw data files are parsed and normalized, then passed to a local Ollama model for metadata extraction and article generation. The pipeline writes both machine-readable records to SQLite and markdown pages to the `threatwiki_data/` folder.
 
-### 2. Install
+1. Load MITRE ATT&CK, ETDA, and optional STIX data
+2. Normalize and merge actor identities across sources
+3. Extract structured metadata with the local LLM
+4. Generate the article content for the wiki
+5. Update technique and software cross-references
+6. Check for contradictions between MITRE and ETDA
+7. Save the result to SQLite and the markdown wiki output
+
+## Requirements
+
+- Python 3.9 or newer
+- Ollama running locally at `http://localhost:11434`
+- Source JSON files placed in `data/`
+
+Required input files:
+
+- `data/mitre_attack_groups.json`
+- `data/threat_actor_profiles.json`
+
+Optional cached STIX data is stored in `data/stix_cache/`.
+
+## Installation
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Validate Environment
+## Quick Start
+
+### 1. Start Ollama
+
+```bash
+ollama serve
+```
+
+Pull the model configured in `config.py` if needed:
+
+```bash
+ollama pull llama3:8b
+```
+
+### 2. Validate the Environment
 
 ```bash
 python main.py validate
 ```
 
-You should see:
-- ✓ Ollama running at http://localhost:11434
-- ✓ Model available (e.g., llama3.1:8b)
-- ✓ Data files present
+This checks that the data files exist and that Ollama is reachable.
 
-### 4. Download STIX (Optional)
+### 3. Fetch MITRE STIX Data
 
 ```bash
 python main.py fetch-stix
 ```
 
-Caches MITRE STIX for 24 hours.
+Use `--force` to ignore the cache and re-download.
 
-### 5. Ingest All Actors
+### 4. Ingest Actors
 
 ```bash
 python main.py ingest --all
 ```
 
-Or ingest a single actor:
+Or ingest a single actor by name or ID:
 
 ```bash
 python main.py ingest --actor "APT29"
 ```
 
-### 6. Browse the Wiki
+Useful options:
+
+- `--force` re-ingests even if a record already exists
+- `--limit 10` ingests only the first 10 actors for testing
+
+### 5. Serve the Wiki
 
 ```bash
 python main.py serve
 ```
 
-Opens http://localhost:8000 in your browser.
+By default this starts the API on `http://localhost:8000` and opens the browser.
 
 ## CLI Commands
 
-### validate
-Check environment readiness. Verifies Ollama, model availability, and data files.
+### `validate`
+
+Checks environment readiness, including Ollama and the required JSON files.
 
 ```bash
 python main.py validate
 ```
 
-### fetch-stix
-Download MITRE STIX frameworks (enterprise, ICS, mobile).
+### `fetch-stix`
+
+Downloads and caches MITRE ATT&CK STIX frameworks.
 
 ```bash
 python main.py fetch-stix [--force]
 ```
 
-### ingest
-Ingest threat actors into the wiki.
+### `ingest`
+
+Runs the ingestion pipeline for one actor or for the full dataset.
 
 ```bash
-python main.py ingest --actor "Aggah" [--force]
+python main.py ingest --actor "Aggah"
 python main.py ingest --all [--force] [--limit 10]
 ```
 
-### serve
-Start the FastAPI server + frontend.
+### `serve`
+
+Starts the FastAPI application and serves the frontend.
 
 ```bash
 python main.py serve [--host 0.0.0.0] [--port 8000]
 ```
 
-### search
-Full-text search actors.
+### `search`
+
+Searches the SQLite full-text index for actors.
 
 ```bash
 python main.py search "iranian wiper"
 ```
 
-### stats
-Display system statistics.
+### `stats`
+
+Prints local system statistics such as actor count, mapped techniques, and unresolved conflicts.
 
 ```bash
 python main.py stats
 ```
 
-### conflicts
-List unresolved contradictions.
+### `conflicts`
+
+Lists unresolved contradictions discovered during ingestion.
 
 ```bash
 python main.py conflicts [--severity high]
 ```
 
-## API Endpoints
+## API Overview
+
+ThreatWiki exposes a local REST API through FastAPI.
 
 ### Actors
 
-- `GET /api/actors` — List actors (paginated, filterable)
-- `GET /api/actors/{id}` — Full actor record
-- `GET /api/actors/{id}/article` — Rendered markdown article
-- `GET /api/actors/{id}/raw` — Normalized JSON before LLM
+- `GET /api/actors` lists paginated actors with optional filters for country, motivation, and tag
+- `GET /api/actors/{id}` returns the full actor record
+- `GET /api/actors/{id}/article` returns the generated markdown article
+- `GET /api/actors/{id}/raw` returns the normalized pre-LLM actor data
 
 ### Techniques
 
-- `GET /api/techniques` — All techniques
-- `GET /api/techniques/{id}` — Technique details
+- `GET /api/techniques` returns all techniques
+- `GET /api/techniques/{id}` returns a single technique record
 
-### Search & Stats
+### Search and Status
 
-- `GET /api/search?q=...` — Full-text search
-- `GET /api/stats` — System statistics
-- `GET /api/log` — Ingestion log
-- `GET /api/conflicts` — Contradictions
+- `GET /api/search?q=...` performs full-text actor search
+- `GET /api/stats` returns aggregate system statistics
+- `GET /api/log` returns the ingestion log
+- `GET /api/conflicts` returns unresolved or filtered contradiction records
 
-### Admin
+### Admin Actions
 
-- `POST /api/admin/ingest/{actor_id}` — Ingest one actor
-- `POST /api/admin/ingest-all` — Full ingestion
-- `POST /api/admin/fetch-stix` — Re-download STIX
+- `POST /api/admin/ingest/{actor_id}` starts ingestion for a single actor
+- `POST /api/admin/ingest-all` starts a full ingestion run
+- `POST /api/admin/fetch-stix` refreshes the STIX cache
 
 ## Configuration
 
-Edit `config.py` to customize:
+Update `config.py` to change paths, model settings, and cache behavior.
 
 ```python
-OLLAMA_BASE_URL      = "http://localhost:11434"
-OLLAMA_MODEL         = "llama3.1:8b"      # Change to any Ollama model
-EXTRACT_TEMPERATURE  = 0.2                # Low = consistent JSON
-ARTICLE_TEMPERATURE  = 0.6                # Moderate = readable prose
-STIX_CACHE_TTL_SECS  = 86400             # 24 hours
-MAX_INPUT_CHARS      = 24000             # Truncate large inputs
+DATA_DIR = "data"
+WIKI_DIR = "threatwiki_data"
+DB_PATH = "threatwiki.db"
+
+OLLAMA_BASE_URL = "http://localhost:11434"
+OLLAMA_MODEL = "llama3:8b"
+EXTRACT_TEMPERATURE = 0.2
+ARTICLE_TEMPERATURE = 0.6
+STIX_CACHE_TTL_SECS = 86400
+MAX_INPUT_CHARS = 24000
 ```
 
 ## Project Structure
 
-```
-threatwiki/
-├── data/                           # Input data (gitignored)
-│   ├── mitre_attack_groups.json
-│   ├── threat_actor_profiles.json
-│   └── stix_cache/                # Auto-downloaded STIX
-│
-├── threatwiki_data/                # Output wiki (can be committed)
-│   ├── actors/                    # One .md per actor
-│   ├── techniques/                # One .md per technique
-│   ├── tools/                     # One .md per tool/malware
-│   ├── flags/                     # Contradiction reports
-│   ├── index.md                   # Master index
-│   └── log.md                     # Audit trail
-│
-├── storage/                        # Database layer
-│   ├── db.py                      # SQLite CRUD
-│   └── schema.sql
-│
-├── ingestion/                      # Data parsers
-│   ├── mitre_parser.py
-│   ├── etda_parser.py
-│   ├── stix_fetcher.py
-│   └── normalizer.py              # Merges all sources
-│
-├── llm/                            # LLM integration
-│   ├── ollama_client.py           # Ollama API wrapper
-│   ├── prompts.py                 # Prompt templates
-│   └── extractor.py               # Runs LLM, parses responses
-│
-├── wiki/                           # Pipeline & output
-│   ├── pipeline.py                # 7-step ingestion
-│   ├── file_writer.py             # Atomic file writes
-│   ├── updater.py                 # Updates cross-references
-│   └── conflict_checker.py        # Detects contradictions
-│
-├── api/                            # FastAPI app
-│   ├── main.py
-│   └── routes/
-│
-├── frontend/                       # Single-file web UI
-│   └── index.html
-│
-├── config.py                       # All settings
-├── main.py                         # CLI entrypoint
-├── requirements.txt
-└── README.md
+```text
+ThreatWIKI/
+├── data/                     # Input JSON and cached STIX feeds
+├── frontend/                 # Single-file local web UI
+├── ingestion/                # Parsers, STIX fetcher, normalizer
+├── llm/                      # Ollama client, prompts, extractor
+├── storage/                  # SQLite schema and database helpers
+├── threatwiki_data/          # Generated wiki output
+├── wiki/                     # Ingestion pipeline and file writers
+├── api/                      # FastAPI application
+├── config.py                 # Central configuration
+├── main.py                   # CLI entrypoint
+└── requirements.txt          # Python dependencies
 ```
 
-## Data Flow
+## Output Data
 
-```
-Raw JSON files
-    ↓
-Python parsers (MITRE, ETDA, STIX)
-    ↓
-normalizer.py (merge + alias matching)
-    ↓
-Ollama (extract metadata + generate articles)
-    ↓
-Two outputs:
-├─ threatwiki.db (SQLite for search/API)
-└─ threatwiki_data/ (human-readable wiki)
-```
+After ingestion, ThreatWiki writes:
 
-## Key Concepts
-
-### Normalizer Output
-
-The normalizer merges all sources into a unified dict per actor:
-
-```json
-{
-  "primary_name": "APT29",
-  "group_id": "G0016",
-  "aliases": ["Cozy Bear", "APT-C-39"],
-  "country": ["Russia"],
-  "country_source": "MITRE",
-  "motivation": ["Espionage"],
-  "first_seen": "2008",
-  "last_seen": "2024",
-  "techniques": [...],
-  "malware": [...],
-  "tools": [...],
-  "references": [...],
-  "sources_present": ["MITRE", "ETDA", "STIX"]
-}
-```
-
-### Alias Matching
-
-Actors are matched across sources by:
-1. Normalizing names (lowercase, remove spaces/punctuation)
-2. Matching against primary names + aliases
-3. Case/punctuation-insensitive
-
-ETDA-only actors get synthetic group IDs: `ETDA-{uuid[:8]}`
-
-### 7-Step Pipeline
-
-Each actor is processed through:
-
-1. **Read** — Load normalized data from all sources
-2. **Extract Metadata** — LLM extracts structured fields (JSON)
-3. **Write Article** — LLM generates markdown article
-4. **Update References** — Updates technique/tool pages
-5. **Check Contradictions** — LLM detects source conflicts
-6. **Update Index** — Adds/updates master table
-7. **Log** — Appends entry to audit trail
+- `threatwiki.db` for searchable structured data
+- `threatwiki_data/actors/` for actor articles
+- `threatwiki_data/techniques/` for technique pages
+- `threatwiki_data/tools/` for tool and malware pages
+- `threatwiki_data/flags/` for contradiction reports
+- `threatwiki_data/log.md` for the ingestion audit trail
 
 ## Troubleshooting
 
-### "Ollama is not running"
+### Ollama is not running
+
+Start the local model server first:
 
 ```bash
 ollama serve
-# In another terminal:
-ollama pull llama3.1:8b
 ```
 
-### "Model llama3.1:8b not found"
+### The model is missing
 
-Pull the model:
-```bash
-ollama pull llama3.1:8b
-```
+Check installed models:
 
-Or change config.py to use an available model:
 ```bash
 ollama list
 ```
 
-### "MITRE data file not found"
+Then pull the one referenced in `config.py`:
 
-Place `mitre_attack_groups.json` in the `data/` directory. Download from:
-https://github.com/mitre/cti/blob/master/enterprise-attack/enterprise-attack.json
+```bash
+ollama pull llama3:8b
+```
 
-### JSON parsing errors
+### Required data files are missing
 
-The LLM is returning non-JSON. Check:
-- Model is available and loaded: `ollama list`
-- Temperature is low (0.2 for JSON)
-- Input is not truncated: check `config.MAX_INPUT_CHARS`
+Make sure these files exist in `data/`:
+
+- `mitre_attack_groups.json`
+- `threat_actor_profiles.json`
+
+### LLM output is not valid JSON
+
+If extraction fails, verify that:
+
+- the Ollama model is available
+- the extraction temperature is low enough for structured output
+- the input is not being truncated by `MAX_INPUT_CHARS`
 
 ## License
 
-Open source — use freely.
-
-## Contributing
-
-Improvements welcome! Areas for enhancement:
-
-- [ ] More robust NER for country detection
-- [ ] Web UI for contradiction resolution
-- [ ] Bulk import of custom threat data
-- [ ] Export to MISP/ATT&CK formats
-- [ ] GraphQL API for relationships
-- [ ] Container support (Docker/OCI)
-
-## References
-
-- [MITRE ATT&CK Framework](https://attack.mitre.org)
-- [APT ETDA Database](https://apt.etda.or.th)
-- [Ollama](https://ollama.ai)
-- [STIX 2.1](https://oasis-open.github.io/cti-documentation/)
-
----
-
-**ThreatWiki v1.0** — Professional threat intelligence, offline and free.
-#   T h r e a t W I K I  
- 
+Open source. Use it freely and adapt it to your own threat intelligence workflow.
