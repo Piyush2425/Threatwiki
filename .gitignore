@@ -1,23 +1,44 @@
-# Python cache
-__pycache__/
-*.pyc
+.env
+.env.*
+!.env.example
 
-# Virtual env
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
 .venv/
 venv/
+env/
+ENV/
 
-# Local env
-.env
-
-# Build/docs
-site/
-
-# Logs/exports artifacts
-logs/*.log
-data/processed/*.json
-data/exports/*.json
-data/exports/*.csv
-
-# Neo4j/Postgres local data
-.pgdata/
+# Local databases and runtime state
 .neo4j/
+.pgdata/
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated data and outputs
+data/stix_cache/
+data/exports/
+data/processed/
+site/
+logs/
+
+# Build and tooling artifacts
+*.log
+dist/
+build/
+*.egg-info/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db

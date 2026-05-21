@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 python-dotenv==1.0.1
 pydantic==2.9.2
 pydantic-settings==2.6.0
@@ -9,3 +10,18 @@ mkdocs==1.6.1
 mkdocs-material==9.5.39
 alembic==1.13.3
 pytest==8.3.3
+=======
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+requests>=2.31.0
+click>=8.1.7
+rich>=13.7.0
+pydantic>=2.6.0
+python-dotenv>=1.0.0
+sqlite-utils>=3.36
+
+
+
+
+
+>>>>>>> 765e685b1452edc511263abdca61e2377ba79fc5
