@@ -1,0 +1,37 @@
+# 3AM
+
+## Aliases
+- None
+
+## Description
+(Symantec) A new ransomware family calling itself 3AM has emerged. To date, the ransomware has only been used in a limited fashion. Symantec’s Threat Hunter Team, part of Broadcom, has seen it used in a single attack by a ransomware affiliate that attempted to deploy LockBit on a target’s network and then switched to 3AM when LockBit was blocked.
+
+3AM is written in Rust and appears to be a completely new malware family. The ransomware attempts to stop multiple services on the infected computer before it begins encrypting files. Once encryption is complete, it attempts to delete Volume Shadow (VSS) copies. It is still unclear whether its authors have any links to known cybercrime organizations.
+
+## Motivation
+- Unknown
+
+## Known Tools
+- None
+
+
+## Related Groups
+- None
+
+## Operations
+- None
+
+## Countries
+- Unknown
+
+## Sectors
+- None
+
+## References
+- https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/3am-ransomware-lockbit
+
+## Graph Relationships
+- None
+
+## Used By Threat Actors (1)
+- [LockBit Gang](../actors/lockbit-gang.md)

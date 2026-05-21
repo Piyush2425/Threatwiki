@@ -1,0 +1,35 @@
+# EMASTEAL
+
+## Aliases
+- None
+
+## Description
+No description available yet.
+
+## Motivation
+- Unknown
+
+## Known Tools
+- None
+
+
+## Related Groups
+- None
+
+## Operations
+- None
+
+## Countries
+- Unknown
+
+## Sectors
+- None
+
+## References
+- None
+
+## Graph Relationships
+- None
+
+## Used By Threat Actors (1)
+- [FIN11](../actors/fin11.md)

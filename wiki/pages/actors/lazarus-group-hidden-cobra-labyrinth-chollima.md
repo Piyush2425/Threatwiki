@@ -1,0 +1,779 @@
+# Lazarus Group, Hidden Cobra, Labyrinth Chollima
+
+## Aliases
+- Lazarus Group
+- Labyrinth Chollima
+- Group 77
+- Hastati Group
+- Whois Hacking Team
+- NewRomanic Cyber Army Team
+- Zinc
+- Hidden Cobra
+- Appleworm
+- APT-C-26
+- ATK 3
+- SectorA01
+- ITG03
+- TA404
+- DEV-0139
+- Guardians of Peace
+- Gods Apostles
+- Gods Disciples
+- UNC577
+- UNC2970
+- UNC4034
+- UNC4736
+- UNC4899
+- Diamond Sleet
+- Citrine Sleet
+- Jade Sleet
+- TraderTraitor
+- Gleaming Pisces
+- Slow Pisces
+- G0032
+
+## Description
+(Malwarebytes) Lazarus Group is commonly believed to be run by the North Korean government, motivated primarily by financial gain as a method of circumventing long-standing sanctions against the regime. They first came to substantial media notice in 2013 with a series of coordinated attacks against an assortment of South Korean broadcasters and financial institutions using DarkSeoul, a wiper program that overwrites sections of the victims’ master boot record.
+
+In November 2014, a large scale breach of Sony Pictures was attributed to Lazarus. The attack was notable due to its substantial penetration across Sony networks, the extensive amount of data exfiltrated and leaked, as well of use of a wiper in a possible attempt to erase forensic evidence. Attribution on the attacks was largely hazy, but the FBI released a statement tying the Sony breach to the earlier DarkSeoul attack, and officially attributed both incidents to North Korea.
+
+Fast forward to May 2017 with the widespread outbreak of WannaCry, a piece of ransomware that used an SMB exploit as an attack vector. Attribution to North Korea rested largely on code reuse between WannaCry and previous North Korean attacks, but this was considered to be thin grounds given the common practice of tool sharing between regional threat groups. Western intelligence agencies released official statements to the public reaffirming the attribution, and on September 6, 2018, the US Department of Justice charged a North Korean national with involvement in both WannaCry and the Sony breach.
+
+Lazarus Group has 3 subgroups:
+1. {{Subgroup: Andariel, Silent Chollima}}
+2. {{Subgroup: BeagleBoyz}}
+3. {{Subgroup: Bluenoroff, APT 38, Stardust Chollima}}
+4. {{Subgroup: Operation Contagious Interview}}
+
+The following groups may be associated with the Lazarus Group: {{Covellite}}, {{Reaper, APT 37, Ricochet Chollima, ScarCruft}}, {{Wassonite}} and {{Moonstone Sleet}}.
+
+## Motivation
+- Information theft and espionage
+- Sabotage and destruction
+- Financial crime
+
+## Known Tools
+- [Mimikatz](../tools/mimikatz.md) (used by 62 threat actors)
+- [Living off the Land](../tools/living-off-the-land.md) (used by 58 threat actors)
+- [Gh0st RAT](../tools/gh0st-rat.md) (used by 25 threat actors)
+- [ProcDump](../tools/procdump.md) (used by 19 threat actors)
+- [EternalBlue](../tools/eternalblue.md) (used by 7 threat actors)
+- [DoublePulsar](../tools/doublepulsar.md) (used by 6 threat actors)
+- [Plink](../tools/plink.md) (used by 6 threat actors)
+- [DarkComet](../tools/darkcomet.md) (used by 3 threat actors)
+- [Dtrack](../tools/dtrack.md) (used by 2 threat actors)
+- [KillDisk](../tools/killdisk.md) (used by 2 threat actors)
+- [NachoCheese](../tools/nachocheese.md) (used by 2 threat actors)
+- [PowerShell RAT](../tools/powershell-rat.md) (used by 2 threat actors)
+- [PSLogger](../tools/pslogger.md) (used by 2 threat actors)
+- [Recon](../tools/recon.md) (used by 2 threat actors)
+- [SmallTiger](../tools/smalltiger.md) (used by 2 threat actors)
+- [3proxy](../tools/3proxy.md) (used by 1 threat actors)
+- [3Rat Client](../tools/3rat-client.md) (used by 1 threat actors)
+- [Andaratm](../tools/andaratm.md) (used by 1 threat actors)
+- [AppleJeus](../tools/applejeus.md) (used by 1 threat actors)
+- [ARTFULPIE](../tools/artfulpie.md) (used by 1 threat actors)
+- [Aryan](../tools/aryan.md) (used by 1 threat actors)
+- [ATMDtrack](../tools/atmdtrack.md) (used by 1 threat actors)
+- [AuditCred](../tools/auditcred.md) (used by 1 threat actors)
+- [BADCALL](../tools/badcall.md) (used by 1 threat actors)
+- [Bankshot](../tools/bankshot.md) (used by 1 threat actors)
+- [BanSwift](../tools/banswift.md) (used by 1 threat actors)
+- [BISTROMATH](../tools/bistromath.md) (used by 1 threat actors)
+- [Bitsran](../tools/bitsran.md) (used by 1 threat actors)
+- [BLINDINGCAN](../tools/blindingcan.md) (used by 1 threat actors)
+- [BlindToad](../tools/blindtoad.md) (used by 1 threat actors)
+- [Bookcode](../tools/bookcode.md) (used by 1 threat actors)
+- [BootWreck](../tools/bootwreck.md) (used by 1 threat actors)
+- [BottomLoader](../tools/bottomloader.md) (used by 1 threat actors)
+- [Brambul](../tools/brambul.md) (used by 1 threat actors)
+- [BTC Changer](../tools/btc-changer.md) (used by 1 threat actors)
+- [BUFFETLINE](../tools/buffetline.md) (used by 1 threat actors)
+- [Castov](../tools/castov.md) (used by 1 threat actors)
+- [CheeseTray](../tools/cheesetray.md) (used by 1 threat actors)
+- [CleanToad](../tools/cleantoad.md) (used by 1 threat actors)
+- [ClientTraficForwarder](../tools/clienttraficforwarder.md) (used by 1 threat actors)
+- [COLDCAT](../tools/coldcat.md) (used by 1 threat actors)
+- [CollectionRAT](../tools/collectionrat.md) (used by 1 threat actors)
+- [Concealment Troy](../tools/concealment-troy.md) (used by 1 threat actors)
+- [Contopee](../tools/contopee.md) (used by 1 threat actors)
+- [CookieTime](../tools/cookietime.md) (used by 1 threat actors)
+- [Dacls RAT](../tools/dacls-rat.md) (used by 1 threat actors)
+- [DAVESHELL](../tools/daveshell.md) (used by 1 threat actors)
+- [DBLL Dropper](../tools/dbll-dropper.md) (used by 1 threat actors)
+- [DeltaCharlie](../tools/deltacharlie.md) (used by 1 threat actors)
+- [Destover](../tools/destover.md) (used by 1 threat actors)
+- [DLRAT](../tools/dlrat.md) (used by 1 threat actors)
+- [Dozer](../tools/dozer.md) (used by 1 threat actors)
+- [Duuzer](../tools/duuzer.md) (used by 1 threat actors)
+- [DyePack](../tools/dyepack.md) (used by 1 threat actors)
+- [ELECTRICFISH](../tools/electricfish.md) (used by 1 threat actors)
+- [FALLCHILL](../tools/fallchill.md) (used by 1 threat actors)
+- [Fimlis](../tools/fimlis.md) (used by 1 threat actors)
+- [Gopuram](../tools/gopuram.md) (used by 1 threat actors)
+- [HARDRAIN](../tools/hardrain.md) (used by 1 threat actors)
+- [Hawup](../tools/hawup.md) (used by 1 threat actors)
+- [Hermes](../tools/hermes.md) (used by 1 threat actors)
+- [HLOADER](../tools/hloader.md) (used by 1 threat actors)
+- [HOOKSHOT](../tools/hookshot.md) (used by 1 threat actors)
+- [HOPLIGHT](../tools/hoplight.md) (used by 1 threat actors)
+- [HOTCROISSANT](../tools/hotcroissant.md) (used by 1 threat actors)
+- [HotelAlfa](../tools/hotelalfa.md) (used by 1 threat actors)
+- [Hotwax](../tools/hotwax.md) (used by 1 threat actors)
+- [HtDnDownLoader](../tools/htdndownloader.md) (used by 1 threat actors)
+- [Http Dr0pper](../tools/http-dr0pper.md) (used by 1 threat actors)
+- [HTTP Troy](../tools/http-troy.md) (used by 1 threat actors)
+- [ICONICSTEALER](../tools/iconicstealer.md) (used by 1 threat actors)
+- [Joanap](../tools/joanap.md) (used by 1 threat actors)
+- [Jokra](../tools/jokra.md) (used by 1 threat actors)
+- [KANDYKORN](../tools/kandykorn.md) (used by 1 threat actors)
+- [KEYMARBLE](../tools/keymarble.md) (used by 1 threat actors)
+- [Koredos](../tools/koredos.md) (used by 1 threat actors)
+- [Lazarus](../tools/lazarus.md) (used by 1 threat actors)
+- [LightlessCan](../tools/lightlesscan.md) (used by 1 threat actors)
+- [LIGHTSHIFT](../tools/lightshift.md) (used by 1 threat actors)
+- [LIGHTSHOW](../tools/lightshow.md) (used by 1 threat actors)
+- [MagicRAT](../tools/magicrat.md) (used by 1 threat actors)
+- [MATA](../tools/mata.md) (used by 1 threat actors)
+- [Mydoom](../tools/mydoom.md) (used by 1 threat actors)
+- [NestEgg](../tools/nestegg.md) (used by 1 threat actors)
+- [NickelLoader](../tools/nickelloader.md) (used by 1 threat actors)
+- [NineRAT](../tools/ninerat.md) (used by 1 threat actors)
+- [NukeSped](../tools/nukesped.md) (used by 1 threat actors)
+- [OpBlockBuster](../tools/opblockbuster.md) (used by 1 threat actors)
+- [PEBBLEDASH](../tools/pebbledash.md) (used by 1 threat actors)
+- [PhanDoor](../tools/phandoor.md) (used by 1 threat actors)
+- [PLANKWALK](../tools/plankwalk.md) (used by 1 threat actors)
+- [PondRAT](../tools/pondrat.md) (used by 1 threat actors)
+- [POOLRAT](../tools/poolrat.md) (used by 1 threat actors)
+- [PowerBrace](../tools/powerbrace.md) (used by 1 threat actors)
+- [PowerRatankba](../tools/powerratankba.md) (used by 1 threat actors)
+- [PowerSpritz](../tools/powerspritz.md) (used by 1 threat actors)
+- [PowerTask](../tools/powertask.md) (used by 1 threat actors)
+- [Proxysvc](../tools/proxysvc.md) (used by 1 threat actors)
+- [Quickcafe](../tools/quickcafe.md) (used by 1 threat actors)
+- [QuiteRAT](../tools/quiterat.md) (used by 1 threat actors)
+- [Ratankba](../tools/ratankba.md) (used by 1 threat actors)
+- [RatankbaPOS](../tools/ratankbapos.md) (used by 1 threat actors)
+- [RawDisk](../tools/rawdisk.md) (used by 1 threat actors)
+- [RedShawl](../tools/redshawl.md) (used by 1 threat actors)
+- [Rifdoor](../tools/rifdoor.md) (used by 1 threat actors)
+- [Rising Sun](../tools/rising-sun.md) (used by 1 threat actors)
+- [RomeoAlfa](../tools/romeoalfa.md) (used by 1 threat actors)
+- [RomeoBravo](../tools/romeobravo.md) (used by 1 threat actors)
+- [RomeoCharlie](../tools/romeocharlie.md) (used by 1 threat actors)
+- [RomeoDelta](../tools/romeodelta.md) (used by 1 threat actors)
+- [RomeoEcho](../tools/romeoecho.md) (used by 1 threat actors)
+- [RomeoFoxtrot](../tools/romeofoxtrot.md) (used by 1 threat actors)
+- [RomeoGolf](../tools/romeogolf.md) (used by 1 threat actors)
+- [RomeoHotel](../tools/romeohotel.md) (used by 1 threat actors)
+- [RomeoMike](../tools/romeomike.md) (used by 1 threat actors)
+- [RomeoNovember](../tools/romeonovember.md) (used by 1 threat actors)
+- [Romeos](../tools/romeos.md) (used by 1 threat actors)
+- [RomeoWhiskey](../tools/romeowhiskey.md) (used by 1 threat actors)
+- [RustBucket](../tools/rustbucket.md) (used by 1 threat actors)
+- [Scout](../tools/scout.md) (used by 1 threat actors)
+- [SHARPKNOT](../tools/sharpknot.md) (used by 1 threat actors)
+- [SheepRAT](../tools/sheeprat.md) (used by 1 threat actors)
+- [SIDESHOW](../tools/sideshow.md) (used by 1 threat actors)
+- [SierraAlfa](../tools/sierraalfa.md) (used by 1 threat actors)
+- [SierraCharlie](../tools/sierracharlie.md) (used by 1 threat actors)
+- [SIGFLIP](../tools/sigflip.md) (used by 1 threat actors)
+- [SLICKSHOES](../tools/slickshoes.md) (used by 1 threat actors)
+- [Stunnel](../tools/stunnel.md) (used by 1 threat actors)
+- [SUDDENICON](../tools/suddenicon.md) (used by 1 threat actors)
+- [SUGARLOADER](../tools/sugarloader.md) (used by 1 threat actors)
+- [TAINTEDSCRIBE](../tools/taintedscribe.md) (used by 1 threat actors)
+- [TAXHAUL](../tools/taxhaul.md) (used by 1 threat actors)
+- [Tdrop](../tools/tdrop.md) (used by 1 threat actors)
+- [Tdrop2](../tools/tdrop2.md) (used by 1 threat actors)
+- [TFlower](../tools/tflower.md) (used by 1 threat actors)
+- [ThreatNeedle](../tools/threatneedle.md) (used by 1 threat actors)
+- [TigerRAT](../tools/tigerrat.md) (used by 1 threat actors)
+- [TOUCHKEY](../tools/touchkey.md) (used by 1 threat actors)
+- [TOUCHMOVE](../tools/touchmove.md) (used by 1 threat actors)
+- [TOUCHSHIFT](../tools/touchshift.md) (used by 1 threat actors)
+- [TOUCHSHOT](../tools/touchshot.md) (used by 1 threat actors)
+- [Troy](../tools/troy.md) (used by 1 threat actors)
+- [TYPEFRAME](../tools/typeframe.md) (used by 1 threat actors)
+- [ValeforBeta](../tools/valeforbeta.md) (used by 1 threat actors)
+- [VEILEDSIGNAL](../tools/veiledsignal.md) (used by 1 threat actors)
+- [VHD](../tools/vhd.md) (used by 1 threat actors)
+- [Volgmer](../tools/volgmer.md) (used by 1 threat actors)
+- [VSingle](../tools/vsingle.md) (used by 1 threat actors)
+- [Vyveva](../tools/vyveva.md) (used by 1 threat actors)
+- [WannaCry](../tools/wannacry.md) (used by 1 threat actors)
+- [WbBot](../tools/wbbot.md) (used by 1 threat actors)
+- [WinorDLL64](../tools/winordll64.md) (used by 1 threat actors)
+- [WolfRAT](../tools/wolfrat.md) (used by 1 threat actors)
+- [Wormhole](../tools/wormhole.md) (used by 1 threat actors)
+- [YamaBot](../tools/yamabot.md) (used by 1 threat actors)
+- [Yort](../tools/yort.md) (used by 1 threat actors)
+
+## Threat Actor Interconnection Index
+- **[Mimikatz](../tools/mimikatz.md)**: used by **62** threat actors.
+  Other groups using this tool:
+  - [ALPHV, BlackCat Gang](../actors/alphv-blackcat-gang.md)
+  - [APT 20, Violin Panda](../actors/apt-20-violin-panda.md)
+  - [APT 29, Cozy Bear, The Dukes](../actors/apt-29-cozy-bear-the-dukes.md)
+  - [APT 32, OceanLotus, SeaLotus](../actors/apt-32-oceanlotus-sealotus.md)
+  - [APT 33, Elfin, Magnallium](../actors/apt-33-elfin-magnallium.md)
+  - [APT 41](../actors/apt-41.md)
+  - [AVIVORE](../actors/avivore.md)
+  - [Boss Spider, Gold Lowell](../actors/boss-spider-gold-lowell.md)
+  - +53 more groups
+- **[Living off the Land](../tools/living-off-the-land.md)**: used by **58** threat actors.
+  Other groups using this tool:
+  - [Antlion](../actors/antlion.md)
+  - [APT 20, Violin Panda](../actors/apt-20-violin-panda.md)
+  - [APT 29, Cozy Bear, The Dukes](../actors/apt-29-cozy-bear-the-dukes.md)
+  - [APT 33, Elfin, Magnallium](../actors/apt-33-elfin-magnallium.md)
+  - [APT 41](../actors/apt-41.md)
+  - [AVIVORE](../actors/avivore.md)
+  - [Berserk Bear, Dragonfly 2.0](../actors/berserk-bear-dragonfly-2-0.md)
+  - [BlackTech, Circuit Panda, Radio Panda](../actors/blacktech-circuit-panda-radio-panda.md)
+  - +49 more groups
+- **[Gh0st RAT](../tools/gh0st-rat.md)**: used by **25** threat actors.
+  Other groups using this tool:
+  - [Anchor Panda, APT 14](../actors/anchor-panda-apt-14.md)
+  - [APT 17, Deputy Dog, Elderwood, Sneaky Panda](../actors/apt-17-deputy-dog-elderwood-sneaky-panda.md)
+  - [APT 18, Dynamite Panda, Wekby](../actors/apt-18-dynamite-panda-wekby.md)
+  - [APT 31, Judgment Panda, Zirconium](../actors/apt-31-judgment-panda-zirconium.md)
+  - [APT 41](../actors/apt-41.md)
+  - [Axiom, Group 72](../actors/axiom-group-72.md)
+  - [Bronze Butler, Tick, RedBaldNight, Stalker Panda](../actors/bronze-butler-tick-redbaldnight-stalker-panda.md)
+  - [Dust Storm](../actors/dust-storm.md)
+  - +16 more groups
+- **[ProcDump](../tools/procdump.md)**: used by **19** threat actors.
+  Other groups using this tool:
+  - [Antlion](../actors/antlion.md)
+  - [APT 20, Violin Panda](../actors/apt-20-violin-panda.md)
+  - [Comment Crew, APT 1](../actors/comment-crew-apt-1.md)
+  - [Dalbit](../actors/dalbit.md)
+  - [Emissary Panda, APT 27, LuckyMouse, Bronze Union](../actors/emissary-panda-apt-27-luckymouse-bronze-union.md)
+  - [FIN13](../actors/fin13.md)
+  - [Goblin Panda, Cycldek, Conimes](../actors/goblin-panda-cycldek-conimes.md)
+  - [Hydrochasma](../actors/hydrochasma.md)
+  - +10 more groups
+- **[EternalBlue](../tools/eternalblue.md)**: used by **7** threat actors.
+  Other groups using this tool:
+  - [APT 3, Gothic Panda, Buckeye](../actors/apt-3-gothic-panda-buckeye.md)
+  - [Calypso](../actors/calypso.md)
+  - [Chafer, APT 39](../actors/chafer-apt-39.md)
+  - [Ke3chang, Vixen Panda, APT 15, GREF, Playful Dragon](../actors/ke3chang-vixen-panda-apt-15-gref-playful-dragon.md)
+  - [Turla, Waterbug, Venomous Bear](../actors/turla-waterbug-venomous-bear.md)
+  - [Wicked Spider, APT 22](../actors/wicked-spider-apt-22.md)
+- **[DoublePulsar](../tools/doublepulsar.md)**: used by **6** threat actors.
+  Other groups using this tool:
+  - [APT 3, Gothic Panda, Buckeye](../actors/apt-3-gothic-panda-buckeye.md)
+  - [Calypso](../actors/calypso.md)
+  - [Equation Group](../actors/equation-group.md)
+  - [Turla, Waterbug, Venomous Bear](../actors/turla-waterbug-venomous-bear.md)
+  - [Wicked Spider, APT 22](../actors/wicked-spider-apt-22.md)
+- **[Plink](../tools/plink.md)**: used by **6** threat actors.
+  Other groups using this tool:
+  - [Chafer, APT 39](../actors/chafer-apt-39.md)
+  - [Gallium](../actors/gallium.md)
+  - [HomeLand Justice](../actors/homeland-justice.md)
+  - [OilRig, APT 34, Helix Kitten, Chrysene](../actors/oilrig-apt-34-helix-kitten-chrysene.md)
+  - [Parisite, Fox Kitten, Pioneer Kitten](../actors/parisite-fox-kitten-pioneer-kitten.md)
+- **[DarkComet](../tools/darkcomet.md)**: used by **3** threat actors.
+  Other groups using this tool:
+  - [APT 33, Elfin, Magnallium](../actors/apt-33-elfin-magnallium.md)
+  - [Transparent Tribe, APT 36](../actors/transparent-tribe-apt-36.md)
+- **[Dtrack](../tools/dtrack.md)**: used by **2** threat actors.
+  Other groups using this tool:
+  - [Wassonite](../actors/wassonite.md)
+- **[KillDisk](../tools/killdisk.md)**: used by **2** threat actors.
+  Other groups using this tool:
+  - [TeleBots](../actors/telebots.md)
+- **[NachoCheese](../tools/nachocheese.md)**: used by **2** threat actors.
+  Other groups using this tool:
+  - [BeagleBoyz](../actors/beagleboyz.md)
+- **[PowerShell RAT](../tools/powershell-rat.md)**: used by **2** threat actors.
+  Other groups using this tool:
+  - [Operation Silent Skimmer](../actors/operation-silent-skimmer.md)
+- **[PSLogger](../tools/pslogger.md)**: used by **2** threat actors.
+  Other groups using this tool:
+  - [BeagleBoyz](../actors/beagleboyz.md)
+- **[Recon](../tools/recon.md)**: used by **2** threat actors.
+  Other groups using this tool:
+  - [Iridium](../actors/iridium.md)
+- **[SmallTiger](../tools/smalltiger.md)**: used by **2** threat actors.
+  Other groups using this tool:
+  - [Kimsuky, Velvet Chollima](../actors/kimsuky-velvet-chollima.md)
+- **[3proxy](../tools/3proxy.md)**: used by **1** threat actors.
+  Other groups using this tool:
+  - None
+- **[3Rat Client](../tools/3rat-client.md)**: used by **1** threat actors.
+  Other groups using this tool:
+  - None
+- **[Andaratm](../tools/andaratm.md)**: used by **1** threat actors.
+  Other groups using this tool:
+  - None
+- **[AppleJeus](../tools/applejeus.md)**: used by **1** threat actors.
+  Other groups using this tool:
+  - None
+- **[ARTFULPIE](../tools/artfulpie.md)**: used by **1** threat actors.
+  Other groups using this tool:
+  - None
+- +136 more tools
+
+## Related Groups
+- None
+
+## Operations
+- {'date': '2007', 'activity': 'Operation “Flame”\nTarget: South Korean government.\nMethod: Disruption and sabotage.'}
+- {'date': '2009-07', 'activity': 'Operation “Troy”\nNorth Korean hackers are suspected of launching a cyber-attack on some of the most important government offices in the US and South Korea in recent days, including the White House, the Pentagon, the New York Stock Exchange and the presidential Blue House in Seoul.\nThe attack took out some of South Korea’s most important websites, including those of the Blue House, the defense ministry, the national assembly, Shinhan bank, Korea Exchange bank and the top internet portal Naver.\nTarget: Government, financial and media institutions in South Korea and USA.\nMethod: DdoS attacks.\nhttps://www.theguardian.com/world/2009/jul/08/south-korea-cyber-attack'}
+- {'date': '2011-03', 'activity': 'Attack on South Korean banks and media\nRecent Distributed Denial of Service (DdoS) attacks on a number South Korean websites have been in news for the past week. The threat responsible for carrying out these attacks is Trojan.Koredos.\nTarget: South Korean organizations.\nMethod: DdoS attacks and destruction of infected machines.\nhttps://www.symantec.com/connect/blogs/trojankoredos-comes-unwelcomed-surprise'}
+- {'date': '2013-03', 'activity': 'Operation “Ten Days of Rain” / ”DarkSeoul”\nComputer networks running three major South Korean banks and the country’s two largest broadcasters were paralyzed Wednesday in attacks that some experts suspected originated in North Korea, which has consistently threatened to cripple its far richer neighbor.\nThe attacks, which left many South Koreans unable to withdraw money from A.T.M.’s and news broadcasting crews staring at blank computer screens, came as the North’s official Korean Central News Agency quoted the country’s leader, Kim Jong-un, as threatening to destroy government installations in the South, along with American bases in the Pacific.\nTarget: Three broadcasting stations and a bank in South Korea.\nMethod: Infecting with viruses, stealing and wiping information.\nhttps://www.nytimes.com/2013/03/21/world/asia/south-korea-computer-network-crashes.html'}
+- {'date': '2013-05', 'activity': 'South Korean Financial Companies Targeted by Castov\nIn the past few months we have been actively monitoring an exploit kit, called Gongda, which is mainly targeting South Korea. Interestingly, we have come across a piece of malware, known as Castov, being delivered by this exploit kit that targets specific South Korean financial companies and their customers. The cybercriminals in this case have done their research on the South Korean online financial landscape.\nhttps://www.symantec.com/connect/blogs/south-korean-financial-companies-targeted-castov'}
+- {'date': '2013-06', 'activity': 'DarkSeoul Cyberattacks Against South Korea Continue on Anniversary of Korean War\nYesterday, June 25, the Korean peninsula observed a series of cyberattacks coinciding with the 63rd anniversary of the start of the Korean War. While multiple attacks were conducted by multiple perpetrators, one of the distributed denial-of-service (DdoS) attacks observed yesterday against South Korean government websites can be directly linked to the DarkSeoul gang and Trojan.Castov.\nhttps://www.symantec.com/connect/blogs/four-years-darkseoul-cyberattacks-against-south-korea-continue-anniversary-korean-war'}
+- {'date': '2014-11', 'activity': 'Operation “Blockbuster”: Breach of Sony Pictures Entertainment\nThe attack on Sony Pictures became public knowledge on November 24, 2014, when Sony employees turned on their computers to be greeted with the sight of a neon red skeleton and the words “Hacked by GOP”, which stood for “Guardians of the Peace”. The message also threatened to release data later that day if an unspecified request was not met. Over the following weeks, huge swathes of information stolen from Sony were released, including: personal information about employees and their families; email correspondence between employees at the company; information about company salaries, unreleased Sony films, and other information.\nTarget: Sony Pictures Entertainment (released the “Interview” movie, ridiculing the North Korean leader).\nMethod: Infecting with malware, stealing and wiping data of the company’s employees, correspondence, copies of unreleased films.\nhttps://www.trendmicro.com/vinfo/us/security/news/cyber-attacks/the-hack-of-sony-pictures-what-you-need-to-know\nhttps://www.operationblockbuster.com/wp-content/uploads/2016/02/Operation-Blockbuster-Report.pdf'}
+- {'date': '2015-06', 'activity': 'Using the Palo Alto Networks AutoFocus threat intelligence platform, we identified several samples of malicious code with behavior similar to the aforementioned Operation Troy campaign dating back to June 2015, over two years after the original attacks in South Korea. Session data revealed a live attack targeting the transportation and logistics sector in Europe.\nhttps://unit42.paloaltonetworks.com/tdrop2-attacks-suggest-dark-seoul-attackers-return/'}
+- {'date': '2017-03', 'activity': 'The Blockbuster Sequel\nThis recently identified activity is targeting Korean speaking individuals, while the threat actors behind the attack likely speak both Korean and English. This blog will detail the recently discovered samples, their functionality, and their ties to the threat group behind Operation Blockbuster.\nhttps://unit42.paloaltonetworks.com/unit42-the-blockbuster-sequel/'}
+- {'date': '2017-05', 'activity': "WannaCry ransomware\nThaiCERT's whitepaper:\nhttps://www.dropbox.com/s/hpr9fas9xbzo2uz/Whitepaper WannaCry Ransomware.pdf?dl=0"}
+- {'date': '2017-06', 'activity': 'We analyzed a new RATANKBA variant (BKDR_RATANKBA.ZAEL–A), discovered in June 2017, that uses a PowerShell script instead of its more traditional PE executable form—a version that other researchers also recently identified.\nhttps://blog.trendmicro.com/trendlabs-security-intelligence/lazarus-campaign-targeting-cryptocurrencies-reveals-remote-controller-tool-evolved-ratankba/'}
+- {'date': '2017-08', 'activity': 'The Blockbuster Saga Continues\nUnit 42 researchers at Palo Alto Networks have discovered new attack activity targeting individuals involved with United States defense contractors.\nhttps://unit42.paloaltonetworks.com/unit42-blockbuster-saga-continues/'}
+- {'date': '2017 Late', 'activity': 'Several financial sector and a casino breaches using KillDisk wiping malware in Latin America and USA.\nhttps://blog.trendmicro.com/trendlabs-security-intelligence/new-killdisk-variant-hits-financial-organizations-in-latin-america/\nhttps://www.welivesecurity.com/2018/04/03/lazarus-killdisk-central-american-casino/'}
+- {'date': '2017/2018', 'activity': 'Cryptocurrency attacks on South Korean exchanges.\nhttps://www.proofpoint.com/sites/default/files/pfpt-us-wp-north-korea-bitten-by-bitcoin-bug.pdf\nhttps://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/lazarus-resurfaces-targets-global-banks-bitcoin-users/'}
+- {'date': '2018-01', 'activity': 'F-Secure’s investigation revealed that a system administrator from the target organization received a phishing document via their personal LinkedIn account. The document masqueraded as a legitimate job advert for a role in a blockchain technology company that matched the employee’s skills.\nhttps://labs.f-secure.com/assets/BlogFiles/f-secureLABS-tlp-white-lazarus-threat-intel-report2.pdf'}
+- {'date': '2018-03', 'activity': 'APT attack on Turkish Financial Sector.\nTarget: Turkish Financial Sector.\nMethod: Spear-phishing with Bankshot implant.\nhttps://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/hidden-cobra-targets-turkish-financial-sector-new-bankshot-implant/'}
+- {'date': '2018-04', 'activity': 'Operation “GhostSecret”\nTarget: The impacted organizations are in industries such as telecommunications, health, finance, critical infrastructure, and entertainment.\nMethod: Spear-phishing with Destover-like implant.\nhttps://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/analyzing-operation-ghostsecret-attack-seeks-to-steal-data-worldwide/'}
+- {'date': '2018-04', 'activity': 'The first artefacts we found relating to MATA were used around April 2018. After that, the actor behind this advanced malware framework used it aggressively to infiltrate corporate entities around the world.\nhttps://securelist.com/mata-multi-platform-targeted-malware-framework/97746/'}
+- {'date': '2018-08', 'activity': 'Operation “AppleJeus”\nTarget: Cryptocurrency exchange.\nMethod: Fake installer and macOS malware.\nhttps://securelist.com/operation-applejeus/87553/'}
+- {'date': '2018-07', 'activity': 'Operation “CryptoCore”\nOperation “Dangerous Password”\nOperation “Leery Turtle”\nhttps://www.clearskysec.com/wp-content/uploads/2020/06/CryptoCore_Group.pdf\nhttps://www.clearskysec.com/wp-content/uploads/2021/05/CryptoCore-Lazarus-Clearsky.pdf'}
+- {'date': '2018 Summer', 'activity': 'Our investigation into the Dtrack RAT actually began with a different activity. In the late summer of 2018, we discovered ATMDtrack, a piece of banking malware targeting Indian banks. Further analysis showed that the malware was designed to be planted on the victim’s ATMs, where it could read and store the data of cards that were inserted into the machines.\nhttps://securelist.com/my-name-is-dtrack/93338/'}
+- {'date': '2018-10', 'activity': 'Operation “Sharpshooter”\nTarget: 87 organizations in many different sectors (majority Government and Defense) across the globe, predominantly in the United States.\nMethod: Rising Sun implant to gather intelligence.\nhttps://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/operation-sharpshooter-targets-global-defense-critical-infrastructure/'}
+- {'date': '2018-11', 'activity': 'More Attacks on Cryptocurrency Businesses\nTarget: Some of the documents (for instance one entitled “sample document for business plan evaluation of venture company”) were prepared in Korean, presumably to target South Korean businesses. Another contains a business overview of what seems to be a Chinese technology consulting group named LAFIZ (“we couldn’t confirm if it’s a legitimate business or another fake company made up by Lazarus,” Kaspersky Lab researchers said). Yet another provided information for coin listings with a translation in Korean, researchers said.\nMethod: Documents containing weaponized macros, “carefully prepared to attract the attention of cryptocurrency professionals.” It utilizes PowerShell to control Windows systems and macOS malware for Apple users.\nhttps://securelist.com/cryptocurrency-businesses-still-being-targeted-by-lazarus/90019/'}
+- {'date': '2019-03', 'activity': 'The infamous Lazarus threat actor group has been found targeting an Israeli defense company, according to new research outlined by a cybersecurity firm ClearSky. The campaign is carried out with an intention to steal military and commercial secrets.\nhttps://cyware.com/news/lazarus-hacking-group-expand-their-attack-horizon-by-targeting-an-israeli-defense-company-02e2ec77'}
+- {'date': '2019-03', 'activity': 'Operation “AppleJeus sequel”\nAs a result of our ongoing efforts, we identified significant changes to the group’s attack methodology.\nhttps://securelist.com/operation-applejeus-sequel/95596/'}
+- {'date': '2019-04', 'activity': '“Hoplight” Malware Campaign\nKnown as “Hoplight,” the malware is a collection of nine files, though most of those are designed to work as obfuscation layers to keep admins and security software from spotting the attack.\nhttps://www.theregister.co.uk/2019/04/10/lazarus_group_malware/'}
+- {'date': '2019-05', 'activity': 'North Korean Tunneling Tool: ELECTRICFISH\nThis report provides analysis of one malicious 32-bit Windows executable file. The malware implements a custom protocol that allows traffic to be funneled between a source and a destination Internet Protocol (IP) address. The malware continuously attempts to reach out to the source and the designation system, which allows either side to initiate a funneling session. The malware can be configured with a proxy server/port and proxy username and password. This feature allows connectivity to a system sitting inside of a proxy server, which allows the actor to bypass the compromised system’s required authentication to reach outside of the network.\nhttps://www.us-cert.gov/ncas/analysis-reports/AR19-129A'}
+- {'date': '2019-05', 'activity': 'Hackers associated with the APT Lazarus/HIDDEN COBRA group were found to be breaking into online stores of large US retailers and planting payment skimmers as early as May 2019.\nhttps://sansec.io/research/north-korea-magecart'}
+- {'date': '2019-09', 'activity': 'Operation “In(ter)caption”\nOperation “In(ter)caption”\nAt the end of last year, we discovered targeted attacks against aerospace and military companies in Europe and the Middle East, active from September to December 2019. A collaborative investigation with two of the affected European companies allowed us to gain insight into the operation and uncover previously undocumented malware.\nhttps://www.welivesecurity.com/wp-content/uploads/2020/06/ESET_Operation_Interception.pdf'}
+- {'date': '2019-09', 'activity': 'Lazarus Group’s MATA Framework Leveraged to Deploy TFlower Ransomware\nhttps://www.sygnia.co/mata-framework'}
+- {'date': '2019-10', 'activity': 'Dacls, the Dual platform RAT\nhttps://blog.netlab.360.com/dacls-the-dual-platform-rat-en/'}
+- {'date': '2019-12', 'activity': 'The Deadly Planeswalker: How The TrickBot Group United High-Tech Crimeware & APT\nhttps://labs.sentinelone.com/the-deadly-planeswalker-how-the-trickbot-group-united-high-tech-crimeware-apt/'}
+- {'date': '2020', 'activity': 'Operation “North Star”\nIn this 2020 campaign McAfee ATR discovered a series of malicious documents containing job postings taken from leading defense contractors to be used as lures, in a very targeted fashion.\nhttps://www.mcafee.com/blogs/other-blogs/mcafee-labs/operation-north-star-a-job-offer-thats-too-good-to-be-true/\nhttps://www.mcafee.com/blogs/other-blogs/mcafee-labs/operation-north-star-summary-of-our-latest-analysis/\nhttps://www.mcafee.com/blogs/other-blogs/mcafee-labs/operation-north-star-behind-the-scenes/'}
+- {'date': '2020', 'activity': 'Operation “Dream Job”\nUpon infection, the attackers collected intelligence regarding the company’s activity, and also its financial affairs, probably in order to try and steal some money from it.\nhttps://www.clearskysec.com/wp-content/uploads/2020/08/Dream-Job-Campaign.pdf'}
+- {'date': '2020-02', 'activity': 'Lazarus BTC Changer\nhttps://www.group-ib.com/blog/btc_changer'}
+- {'date': '2020-03', 'activity': 'Lazarus on the hunt for big game\nhttps://securelist.com/lazarus-on-the-hunt-for-big-game/97757/'}
+- {'date': '2020-04', 'activity': 'New Mac variant of Lazarus Dacls RAT distributed via Trojanized 2FA app\nhttps://blog.malwarebytes.com/threat-analysis/2020/05/new-mac-variant-of-lazarus-dacls-rat-distributed-via-trojanized-2fa-app/'}
+- {'date': '2020-04', 'activity': 'We discovered another malware cluster named CookieTime used in a campaign mainly focused on the defense industry.\nhttps://securelist.com/apt-trends-report-q1-2021/101967/'}
+- {'date': '2020-06', 'activity': 'Covid-19 Relief: North Korea Hackers Lazarus Planning Massive Attack on US, UK, Japan, Singapore, India, South Korea?\nhttps://www.ibtimes.sg/covid-19-relief-north-korea-hackers-lazarus-planning-massive-attack-us-uk-japan-singapore-47072'}
+- {'date': '2020-06', 'activity': 'ESET researchers have discovered a previously undocumented Lazarus backdoor, which they have dubbed Vyveva, being used to attack a freight logistics company in South Africa.\nhttps://www.welivesecurity.com/2021/04/08/are-you-afreight-dark-watch-out-vyveva-new-lazarus-backdoor/'}
+- {'date': '2020 Mid', 'activity': 'Lazarus targets defense industry with ThreatNeedle\nhttps://ics-cert.kaspersky.com/media/Kaspersky-ICS-CERT-Lazarus-targets-defense-industry-with-Threatneedle-En.pdf'}
+- {'date': '2020-08', 'activity': "North Korean hackers are targeting Israel's defense sector, Israel Ministry of Defense claims\nhttps://www.cyberscoop.com/north-korea-hackers-lazarus-group-israel-defense/"}
+- {'date': '2020-11', 'activity': 'ESET researchers uncover a novel Lazarus supply-chain attack leveraging WIZVERA VeraPort software\nhttps://www.welivesecurity.com/2020/11/16/lazarus-supply-chain-attack-south-korea/'}
+- {'date': '2020-12', 'activity': 'As the COVID-19 crisis grinds on, some threat actors are trying to speed up vaccine development by any means available. We have found evidence that actors, such as the Lazarus group, are going after intelligence that could help these efforts by attacking entities related to COVID-19 research.\nhttps://securelist.com/lazarus-covets-covid-19-related-intelligence/99906/'}
+- {'date': '2021-01', 'activity': 'New campaign targeting security researchers\nhttps://blog.google/threat-analysis-group/new-campaign-targeting-security-researchers/\nhttps://www.zdnet.com/article/google-north-korean-hackers-have-targeted-security-researchers-via-social-media/\nhttps://www.microsoft.com/security/blog/2021/01/28/zinc-attacks-against-security-researchers/'}
+- {'date': '2021-03', 'activity': 'Lazarus Attack Activities Targeting Japan (VSingle/ValeforBeta)\nhttps://blogs.jpcert.or.jp/en/2021/03/Lazarus_malware3.html'}
+- {'date': '2021-03', 'activity': 'Update on campaign targeting security researchers\nhttps://blog.google/threat-analysis-group/update-campaign-targeting-security-researchers/'}
+- {'date': '2021 Spring', 'activity': 'Lazarus campaign TTPs and evolution\nhttps://cybersecurity.att.com/blogs/labs-research/lazarus-campaign-ttps-and-evolution'}
+- {'date': '2021 Autumn', 'activity': 'Amazon‑themed campaigns of Lazarus in the Netherlands and Belgium\nhttps://www.welivesecurity.com/2022/09/30/amazon-themed-campaigns-lazarus-netherlands-belgium/'}
+- {'date': '2021-06', 'activity': 'APT actor Lazarus attacks defense industry, develops supply chain attack capabilities\nhttps://usa.kaspersky.com/about/press-releases/2021_apt-actor-lazarus-attacks-defense-industry-develops-supply-chain-attack-capabilities'}
+- {'date': '2021-11', 'activity': 'Lazarus hackers target researchers with trojanized IDA Pro\nhttps://www.bleepingcomputer.com/news/security/lazarus-hackers-target-researchers-with-trojanized-ida-pro/'}
+- {'date': '2021-12', 'activity': 'Lazarus Trojanized DeFi app for delivering malware\nhttps://securelist.com/lazarus-trojanized-defi-app/106195/'}
+- {'date': '2022', 'activity': 'Analysis Report on Lazarus Threat Group’s Volgmer and Scout Malware\nhttps://asec.ahnlab.com/en/57685/'}
+- {'date': '2022-01', 'activity': 'North Korea’s Lazarus APT leverages Windows Update client, GitHub in latest campaign\nhttps://blog.malwarebytes.com/threat-intelligence/2022/01/north-koreas-lazarus-apt-leverages-windows-update-client-github-in-latest-campaign/'}
+- {'date': '2022-01', 'activity': 'Lazarus Targets Chemical Sector\nhttps://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/lazarus-dream-job-chemical'}
+- {'date': '2022-02', 'activity': 'Operation “LolZarus”\nQualys Threat Research has identified a new Lazarus campaign using employment phishing lures targeting the defence sector.\nhttps://blog.qualys.com/vulnerabilities-threat-research/2022/02/08/lolzarus-lazarus-group-incorporating-lolbins-into-campaigns'}
+- {'date': '2022-02', 'activity': 'On February 10, Threat Analysis Group discovered two distinct North Korean government-backed attacker groups exploiting a remote code execution vulnerability in Chrome, CVE-2022-0609.\nhttps://blog.google/threat-analysis-group/countering-threats-north-korea/'}
+- {'date': '2022 Early', 'activity': 'Tracing State-Aligned Activity Targeting Journalists, Media\nhttps://www.proofpoint.com/us/blog/threat-insight/above-fold-and-your-inbox-tracing-state-aligned-activity-targeting-journalists'}
+- {'date': '2022-02', 'activity': 'Lazarus and the tale of three RATs\nhttps://blog.talosintelligence.com/2022/09/lazarus-three-rats.html'}
+- {'date': '2022-02', 'activity': 'MagicRAT: Lazarus’ latest gateway into victim networks\nhttps://blog.talosintelligence.com/2022/09/lazarus-magicrat.html'}
+- {'date': '2022-03', 'activity': 'A hacker stole $625 million from the blockchain behind NFT game Axie Infinity\nhttps://www.theverge.com/2022/3/29/23001620/sky-mavis-axie-infinity-ronin-blockchain-validation-defi-hack-nft\nhttps://www.cisa.gov/uscert/ncas/alerts/aa22-108a'}
+- {'date': '2022-04', 'activity': 'Lazarus Group Exploiting Log4Shell Vulnerability (NukeSped)\nhttps://asec.ahnlab.com/en/34461/'}
+- {'date': '2022-05', 'activity': 'Lazarus Group Exploits Zero-Day Vulnerability to Hack South Korean Financial Entity\nhttps://thehackernews.com/2023/03/lazarus-group-exploits-zero-day.html'}
+- {'date': '2022-06', 'activity': 'North Korea accused of orchestrating $100 million Harmony crypto hack\nhttps://therecord.media/north-korea-accused-of-orchestrating-100-million-harmony-crypto-hack/'}
+- {'date': '2022-06', 'activity': 'Stealing the LIGHTSHOW\nhttps://www.mandiant.com/resources/blog/lightshow-north-korea-unc2970\nhttps://www.mandiant.com/resources/blog/lightshift-and-lightshow'}
+- {'date': '2022-06', 'activity': 'ZINC weaponizing open-source software\nhttps://www.microsoft.com/en-us/security/blog/2022/09/29/zinc-weaponizing-open-source-software/'}
+- {'date': '2022-06', 'activity': '₿uyer ₿eware: Fake Cryptocurrency Applications Serving as Front for AppleJeus Malware\nhttps://www.volexity.com/blog/2022/12/01/buyer-beware-fake-cryptocurrency-applications-serving-as-front-for-applejeus-malware/\nhttps://www.microsoft.com/en-us/security/blog/2022/12/06/dev-0139-launches-targeted-attacks-against-the-cryptocurrency-industry/'}
+- {'date': '2022-07', 'activity': 'Lazarus and the tale of three RATs\nhttps://blog.talosintelligence.com/lazarus-three-rats/'}
+- {'date': '2022-08', 'activity': 'deBridge Finance crypto platform targeted by Lazarus hackers\nhttps://www.bleepingcomputer.com/news/security/debridge-finance-crypto-platform-targeted-by-lazarus-hackers/'}
+- {'date': '2022-08', 'activity': 'Lazarus ‘Operation In(ter)ception’ Targets macOS Users Dreaming of Jobs in Crypto\nhttps://www.sentinelone.com/blog/lazarus-operation-interception-targets-macos-users-dreaming-of-jobs-in-crypto/'}
+- {'date': '2022-08', 'activity': 'Operation “No Pineapple!”\nNorth Korean hackers stole research data in two-month-long breach\nhttps://www.bleepingcomputer.com/news/security/north-korean-hackers-stole-research-data-in-two-month-long-breach/'}
+- {'date': '2022-09', 'activity': 'SlowMist: Investigation of North Korean APT’s Large-Scale Phishing Attack on NFT Users\nhttps://slowmist.medium.com/slowmist-our-in-depth-investigation-of-north-korean-apts-large-scale-phishing-attack-on-nft-users-362117600519'}
+- {'date': '2022-09', 'activity': 'Lazarus and the FudModule Rootkit: Beyond BYOVD with an Admin-to-Kernel Zero-Day\nhttps://decoded.avast.io/janvojtesek/lazarus-and-the-fudmodule-rootkit-beyond-byovd-with-an-admin-to-kernel-zero-day/'}
+- {'date': '2022 Late', 'activity': 'DPRK Using Unpatched Zimbra Devices to Spy on Researchers\nhttps://www.darkreading.com/remote-workforce/dprk-using-unpatched-zimbra-devices-to-spy-on-researchers-'}
+- {'date': '2022 Late', 'activity': '3CX Software Supply Chain Compromise Initiated by a Prior Software Supply Chain Compromise; Suspected North Korean Actor Responsible\nhttps://www.mandiant.com/resources/blog/3cx-software-supply-chain-compromise\nhttps://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/xtrader-3cx-supply-chain'}
+- {'date': '2022 Late', 'activity': 'North Korean hackers linked to defense sector supply-chain attack\nhttps://www.bleepingcomputer.com/news/security/north-korean-hackers-linked-to-defense-sector-supply-chain-attack/'}
+- {'date': '2022-11', 'activity': 'DPRK hacking groups breach South Korean defense contractors\nhttps://www.bleepingcomputer.com/news/security/dprk-hacking-groups-breach-south-korean-defense-contractors/'}
+- {'date': '2023 Early', 'activity': "Lazarus Group's infrastructure reuse leads to discovery of new malware\nhttps://blog.talosintelligence.com/lazarus-collectionrat/"}
+- {'date': '2023 Early', 'activity': 'Lazarus Group exploits ManageEngine vulnerability to deploy QuiteRAT\nhttps://blog.talosintelligence.com/lazarus-quiterat/'}
+- {'date': '2023-03', 'activity': 'More evidence links 3CX supply-chain attack to North Korean hacking group\nhttps://therecord.media/3cx-attack-north-korea-lazarus-group\nhttps://securelist.com/gopuram-backdoor-deployed-through-3cx-supply-chain-attack/109344/\nhttps://www.3cx.com/blog/news/mandiant-initial-results/'}
+- {'date': '2023-03', 'activity': 'Linux malware strengthens links between Lazarus and the 3CX supply‑chain attack\nhttps://www.welivesecurity.com/2023/04/20/linux-malware-strengthens-links-lazarus-3cx-supply-chain-attack/'}
+- {'date': '2023-03', 'activity': 'Lazarus luring employees with trojanized coding challenges: The case of a Spanish aerospace company\nhttps://www.welivesecurity.com/en/eset-research/lazarus-luring-employees-trojanized-coding-challenges-case-spanish-aerospace-company/'}
+- {'date': '2023-05', 'activity': 'Lazarus Group Targeting Windows IIS Web Servers\nhttps://asec.ahnlab.com/en/53132/'}
+- {'date': '2023-06', 'activity': 'North Korea’s Lazarus Group Likely Responsible For $35 Million Atomic Crypto Theft\nhttps://hub.elliptic.co/analysis/north-korea-s-lazarus-group-likely-responsible-for-35-million-atomic-crypto-theft/'}
+- {'date': '2023-06', 'activity': 'Lazarus Threat Group Exploiting Vulnerability of Korean Finance Security Solution\nhttps://asec.ahnlab.com/en/54195/'}
+- {'date': '2023-07', 'activity': 'North Korea Leverages SaaS Provider in a Targeted Supply Chain Attack\nhttps://www.mandiant.com/resources/blog/north-korea-supply-chain'}
+- {'date': '2023-07', 'activity': 'Security alert: social engineering campaign targets technology industry employees\nhttps://github.blog/2023-07-18-security-alert-social-engineering-campaign-targets-technology-industry-employees/'}
+- {'date': '2023-07', 'activity': 'Lazarus Threat Group Attacking Windows Servers to Use as Malware Distribution Points\nhttps://asec.ahnlab.com/en/55369/'}
+- {'date': '2023-07', 'activity': 'CoinsPaid blames Lazarus hackers for theft of $37,300,000 in crypto\nhttps://www.bleepingcomputer.com/news/security/coinspaid-blames-lazarus-hackers-for-theft-of-37-300-000-in-crypto/'}
+- {'date': '2023-07', 'activity': 'Lazarus hackers linked to $60 million Alphapo cryptocurrency heist\nhttps://www.bleepingcomputer.com/news/security/lazarus-hackers-linked-to-60-million-alphapo-cryptocurrency-heist/'}
+- {'date': '2023-07', 'activity': 'A cascade of compromise: unveiling Lazarus’ new campaign\nhttps://securelist.com/unveiling-lazarus-new-campaign/110888/'}
+- {'date': '2023-08', 'activity': 'VMConnect: Malicious PyPI packages imitate popular open source modules\nhttps://www.reversinglabs.com/blog/vmconnect-malicious-pypi-packages-imitate-popular-open-source-modules\nhttps://www.reversinglabs.com/blog/vmconnect-supply-chain-campaign-continues'}
+- {'date': '2023-09', 'activity': 'FBI Identifies Lazarus Group Cyber Actors as Responsible for Theft of $41 Million from Stake.com\nhttps://www.fbi.gov/news/press-releases/fbi-identifies-lazarus-group-cyber-actors-as-responsible-for-theft-of-41-million-from-stakecom'}
+- {'date': '2023-09', 'activity': 'CoinEx confirms hack after $31 million in cryptocurrency allegedly stolen from exchange\nhttps://therecord.media/coinex-confirms-hack-after-31-million-allegedly-stolen\nhttps://therecord.media/coinex-cryptocurrency-heist-north-korea'}
+- {'date': '2023-10', 'activity': 'Multiple North Korean threat actors exploiting the TeamCity CVE-2023-42793 vulnerability\nhttps://www.microsoft.com/en-us/security/blog/2023/10/18/multiple-north-korean-threat-actors-exploiting-the-teamcity-cve-2023-42793-vulnerability/'}
+- {'date': '2023-10', 'activity': 'Operation “Dream Magic”\nhttps://asec.ahnlab.com/en/57736/'}
+- {'date': '2023-10', 'activity': 'Elastic catches DPRK passing out KANDYKORN\nhttps://www.elastic.co/security-labs/elastic-catches-dprk-passing-out-kandykorn\nhttps://www.sentinelone.com/blog/dprk-crypto-theft-macos-rustbucket-droppers-pivot-to-deliver-kandykorn-payloads/'}
+- {'date': '2023-10', 'activity': 'Diamond Sleet supply chain compromise distributes a modified CyberLink installer\nhttps://www.microsoft.com/en-us/security/blog/2023/11/22/diamond-sleet-supply-chain-compromise-distributes-a-modified-cyberlink-installer/'}
+- {'date': '2024-01', 'activity': 'Lazarus Group Uses the DLL Side-Loading Technique\nhttps://asec.ahnlab.com/en/60792/'}
+- {'date': '2024-02', 'activity': 'New Malicious PyPI Packages used by Lazarus\nhttps://blogs.jpcert.or.jp/en/2024/02/lazarus_pypi.html'}
+- {'date': '2024-02', 'activity': 'Slow Pisces Targets Developers With Coding Challenges and Introduces New Customized Python Malware\nhttps://unit42.paloaltonetworks.com/slow-pisces-new-custom-malware/'}
+- {'date': '2024-05', 'activity': 'The Crypto Game of Lazarus APT: Investors vs. Zero-days\nhttps://securelist.com/lazarus-apt-steals-crypto-with-a-tank-game/114282/'}
+- {'date': '2024-05', 'activity': 'FBI links North Korean hackers to $308 million crypto heist\nhttps://www.bleepingcomputer.com/news/security/fbi-links-north-korean-hackers-to-308-million-crypto-heist/'}
+- {'date': '2024-06', 'activity': 'Fake recruiter coding tests target devs with malicious Python packages\nhttps://www.reversinglabs.com/blog/fake-recruiter-coding-tests-target-devs-with-malicious-python-packages'}
+- {'date': '2024-06', 'activity': 'An Offer You Can Refuse: UNC2970 Backdoor Deployment Using Trojanized PDF Reader\nhttps://cloud.google.com/blog/topics/threat-intelligence/unc2970-backdoor-trojanized-pdf-reader'}
+- {'date': '2024-08', 'activity': 'North Korean threat actor Citrine Sleet exploiting Chromium zero-day\nhttps://www.microsoft.com/en-us/security/blog/2024/08/30/north-korean-threat-actor-citrine-sleet-exploiting-chromium-zero-day/'}
+- {'date': '2024-09', 'activity': 'Gleaming Pisces Poisoned Python Packages Campaign Delivers PondRAT Linux and MacOS Backdoors\nhttps://unit42.paloaltonetworks.com/gleaming-pisces-applejeus-poolrat-and-pondrat/'}
+- {'date': '2024-10', 'activity': 'Radiant links $50 million crypto heist to North Korean hackers\nhttps://www.bleepingcomputer.com/news/security/radiant-links-50-million-crypto-heist-to-north-korean-hackers/'}
+- {'date': '2024-11', 'activity': 'Operation “SyncHole”\nOperation SyncHole: Lazarus APT goes back to the well\nhttps://securelist.com/operation-synchole-watering-hole-attacks-by-lazarus/116326/'}
+- {'date': '2025-01', 'activity': 'Operation “99”\nNorth Korean State Sponsored Supply Chain Attack on Tech Innovation\nhttps://securityscorecard.com/wp-content/uploads/2025/01/Report_011325_Strike_Operation99.pdf'}
+- {'date': '2025-01', 'activity': 'Operation “Phantom Circuit”\nOperation Phantom Circuit: North Korea’s Global Data Exfiltration Campaign\nhttps://securityscorecard.com/wp-content/uploads/2025/01/Operation-Phantom-Circuit-Report_012725_03.pdf'}
+- {'date': '2025-01', 'activity': 'Operation “Marstech Mayhem”\nLazarus Group’s Open-Source Trap: North Korea’s New Malware Tactic Targeting Developers and Crypto Wallets\nhttps://securityscorecard.com/wp-content/uploads/2025/02/Operation-Marstech-Mayhem-Report_021025_03.pdf'}
+- {'date': '2025-02', 'activity': 'North Korean hackers linked to $1.5 billion ByBit crypto heist\nhttps://www.bleepingcomputer.com/news/security/north-korean-hackers-linked-to-15-billion-bybit-crypto-heist/\nhttps://therecord.media/north-koreans-initial-laundering-bybit-hack'}
+- {'date': '2025-04', 'activity': 'Beyond the Pond Phish: Unraveling Lazarus Group’s Evolving Tactics\nhttps://blog.bitmex.com/bitmex-busts-lazarus-group/'}
+- {'date': '2025-05', 'activity': 'BitoPro exchange links Lazarus hackers to $11 million crypto heist\nhttps://www.bleepingcomputer.com/news/security/bitopro-exchange-links-lazarus-hackers-to-11-million-crypto-heist/'}
+
+## Countries
+- North Korea
+
+## Sectors
+- Aerospace
+- Defense
+- Energy
+- Engineering
+- Financial
+- Government
+- Healthcare
+- Media
+- Shipping and Logistics
+- Technology
+- BitCoin exchanges
+
+## References
+- https://blog.malwarebytes.com/threat-analysis/2019/03/the-advanced-persistent-threat-files-lazarus-group/
+- https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/a-look-into-the-lazarus-groups-operations
+- https://www.kaspersky.com/about/press-releases/2017_chasing-lazarus-a-hunt-for-the-infamous-hackers-to-prevent-large-bank-robberies
+- https://medium.com/threat-intel/lazarus-attacks-wannacry-5fdeddee476c
+- https://content.fireeye.com/apt/rpt-apt38
+- https://www.us-cert.gov/HIDDEN-COBRA-North-Korean-Malicious-Cyber-Activity
+- https://www.us-cert.gov/ncas/alerts/aa20-106a
+- https://www.us-cert.gov/ncas/current-activity/2020/05/12/north-korean-malicious-cyber-activity
+- https://global.ahnlab.com/global/upload/download/techreport/%5BAhnLab%5DAndariel_a_Subgroup_of_Lazarus%20(3).pdf
+- https://exchange.xforce.ibmcloud.com/threat-group/0c0c39d309b5c7f00a0a7edd54bb025e
+- https://www.sentinelone.com/blog/four-distinct-families-of-lazarus-malware-target-apples-macos-platform/
+- http://www.documentcloud.org/documents/7038686-US-Army-report-on-North-Korean-military.html
+- https://public.intel471.com/blog/partners-in-crime-north-koreans-and-elite-russian-speaking-cybercriminals/
+- https://www.hvs-consulting.de/media/downloads/ThreatReport-Lazarus.pdf
+- https://www.newyorker.com/magazine/2021/04/26/the-incredible-rise-of-north-koreas-hacking-army
+- https://blogs.jpcert.or.jp/en/2021/01/Lazarus_tools.html
+- https://www.ptsecurity.com/ww-en/analytics/pt-esc-threat-intelligence/lazarus-recruitment/
+- https://www.trellix.com/en-us/about/newsroom/stories/threat-labs/the-hermit-kingdoms-ransomware-play.html
+- https://asec.ahnlab.com/en/48223/
+- https://securelist.com/the-lazarus-group-deathnote-campaign/109490/
+- https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-108a
+- https://www.trmlabs.com/post/inside-north-koreas-crypto-heists
+- https://www.elliptic.co/blog/how-the-lazarus-group-is-stepping-up-crypto-hacks-and-changing-its-tactics
+- https://thehackernews.com/2023/10/north-koreas-lazarus-group-launders-900.html
+- https://www.hhs.gov/sites/default/files/manage-engine-vulnerability-sector-alert-tlpclear.pdf
+- https://eng.nis.go.kr/common/download.do?type=&seq=8E464392CD0485169FA97278AEE8B607
+- https://go.recordedfuture.com/hubfs/reports/cta-2023-1130.pdf
+- https://www.trmlabs.com/post/north-korean-hackers-stole-600-million-in-crypto-in-2023
+- https://jsac.jpcert.or.jp/archive/2024/pdf/JSAC2024_1_6_dongwook-kim_seulgi-lee_en.pdf
+- https://www.elliptic.co/blog/north-korean-hackers-return-to-tornado-cash-despite-sanctions
+- https://www.bleepingcomputer.com/news/cryptocurrency/coinstats-says-north-korean-hackers-breached-1-590-crypto-wallets/
+- https://www.group-ib.com/blog/apt-lazarus-python-scripts/
+- https://www.group-ib.com/blog/stealthy-attributes-of-apt-lazarus/
+- https://securelist.com/lazarus-new-malware/115059/
+- https://www.sonatype.com/hubfs/White_Papers/How-North-Korea-Backed-Lazarus-Group-is-Weaponizing-Open-Source-Whitepaper.pdf
+
+## Graph Relationships
+- USES -> tool: `3proxy`
+- USES -> tool: `3rat-client`
+- USES -> tool: `andaratm`
+- USES -> tool: `applejeus`
+- USES -> tool: `artfulpie`
+- USES -> tool: `aryan`
+- USES -> tool: `atmdtrack`
+- USES -> tool: `auditcred`
+- USES -> tool: `badcall`
+- USES -> tool: `bankshot`
+- USES -> tool: `banswift`
+- USES -> tool: `bistromath`
+- USES -> tool: `bitsran`
+- USES -> tool: `blindingcan`
+- USES -> tool: `blindtoad`
+- USES -> tool: `bookcode`
+- USES -> tool: `bootwreck`
+- USES -> tool: `bottomloader`
+- USES -> tool: `brambul`
+- USES -> tool: `btc-changer`
+- USES -> tool: `buffetline`
+- USES -> tool: `castov`
+- USES -> tool: `cheesetray`
+- USES -> tool: `cleantoad`
+- USES -> tool: `clienttraficforwarder`
+- USES -> tool: `coldcat`
+- USES -> tool: `collectionrat`
+- USES -> tool: `concealment-troy`
+- USES -> tool: `contopee`
+- USES -> tool: `cookietime`
+- USES -> tool: `dacls-rat`
+- USES -> tool: `darkcomet`
+- USES -> tool: `daveshell`
+- USES -> tool: `dbll-dropper`
+- USES -> tool: `deltacharlie`
+- USES -> tool: `destover`
+- USES -> tool: `dlrat`
+- USES -> tool: `dozer`
+- USES -> tool: `doublepulsar`
+- USES -> tool: `threatneedle`
+- USES -> tool: `dtrack`
+- USES -> tool: `duuzer`
+- USES -> tool: `dyepack`
+- USES -> tool: `electricfish`
+- USES -> tool: `eternalblue`
+- USES -> tool: `fallchill`
+- USES -> tool: `fimlis`
+- USES -> tool: `lightshow`
+- USES -> tool: `gh0st-rat`
+- USES -> tool: `gopuram`
+- USES -> tool: `hardrain`
+- USES -> tool: `hawup`
+- USES -> tool: `hermes`
+- USES -> tool: `hloader`
+- USES -> tool: `hookshot`
+- USES -> tool: `hoplight`
+- USES -> tool: `hotelalfa`
+- USES -> tool: `hotcroissant`
+- USES -> tool: `hotwax`
+- USES -> tool: `htdndownloader`
+- USES -> tool: `http-dr0pper`
+- USES -> tool: `http-troy`
+- USES -> tool: `iconicstealer`
+- USES -> tool: `joanap`
+- USES -> tool: `jokra`
+- USES -> tool: `kandykorn`
+- USES -> tool: `keymarble`
+- USES -> tool: `killdisk`
+- USES -> tool: `koredos`
+- USES -> tool: `lazarus`
+- USES -> tool: `lightlesscan`
+- USES -> tool: `lightshift`
+- USES -> tool: `magicrat`
+- USES -> tool: `mata`
+- USES -> tool: `mimikatz`
+- USES -> tool: `mydoom`
+- USES -> tool: `nachocheese`
+- USES -> tool: `nestegg`
+- USES -> tool: `nickelloader`
+- USES -> tool: `ninerat`
+- USES -> tool: `nukesped`
+- USES -> tool: `opblockbuster`
+- USES -> tool: `pebbledash`
+- USES -> tool: `phandoor`
+- USES -> tool: `plankwalk`
+- USES -> tool: `plink`
+- USES -> tool: `pondrat`
+- USES -> tool: `poolrat`
+- USES -> tool: `powerbrace`
+- USES -> tool: `powerratankba`
+- USES -> tool: `powershell-rat`
+- USES -> tool: `powerspritz`
+- USES -> tool: `powertask`
+- USES -> tool: `procdump`
+- USES -> tool: `proxysvc`
+- USES -> tool: `pslogger`
+- USES -> tool: `quickcafe`
+- USES -> tool: `quiterat`
+- USES -> tool: `ratankba`
+- USES -> tool: `ratankbapos`
+- USES -> tool: `rawdisk`
+- USES -> tool: `recon`
+- USES -> tool: `redshawl`
+- USES -> tool: `rifdoor`
+- USES -> tool: `rising-sun`
+- USES -> tool: `romeos`
+- USES -> tool: `romeoalfa`
+- USES -> tool: `romeobravo`
+- USES -> tool: `romeocharlie`
+- USES -> tool: `romeodelta`
+- USES -> tool: `romeoecho`
+- USES -> tool: `romeofoxtrot`
+- USES -> tool: `romeogolf`
+- USES -> tool: `romeohotel`
+- USES -> tool: `romeomike`
+- USES -> tool: `romeonovember`
+- USES -> tool: `romeowhiskey`
+- USES -> tool: `rustbucket`
+- USES -> tool: `scout`
+- USES -> tool: `sharpknot`
+- USES -> tool: `sheeprat`
+- USES -> tool: `sideshow`
+- USES -> tool: `sierraalfa`
+- USES -> tool: `sierracharlie`
+- USES -> tool: `sigflip`
+- USES -> tool: `slickshoes`
+- USES -> tool: `smalltiger`
+- USES -> tool: `stunnel`
+- USES -> tool: `suddenicon`
+- USES -> tool: `sugarloader`
+- USES -> tool: `taintedscribe`
+- USES -> tool: `taxhaul`
+- USES -> tool: `tdrop`
+- USES -> tool: `tdrop2`
+- USES -> tool: `tflower`
+- USES -> tool: `tigerrat`
+- USES -> tool: `touchkey`
+- USES -> tool: `touchmove`
+- USES -> tool: `touchshift`
+- USES -> tool: `touchshot`
+- USES -> tool: `troy`
+- USES -> tool: `typeframe`
+- USES -> tool: `valeforbeta`
+- USES -> tool: `veiledsignal`
+- USES -> tool: `vhd`
+- USES -> tool: `volgmer`
+- USES -> tool: `vsingle`
+- USES -> tool: `vyveva`
+- USES -> tool: `wannacry`
+- USES -> tool: `wbbot`
+- USES -> tool: `winordll64`
+- USES -> tool: `wolfrat`
+- USES -> tool: `wormhole`
+- USES -> tool: `yamabot`
+- USES -> tool: `yort`
+- USES -> tool: `living-off-the-land`
+- RELATED_TO -> operation: `date-2007-activity-operation-flame-ntarget-south-korean-government-nmethod-disrupti-6a34065781f3`
+- RELATED_TO -> operation: `date-2009-07-activity-operation-troy-nnorth-korean-hackers-are-suspected-of-launchi-dde0eb7eeff6`
+- RELATED_TO -> operation: `date-2011-03-activity-attack-on-south-korean-banks-and-media-nrecent-distributed-de-d0dd467e52fb`
+- RELATED_TO -> operation: `date-2013-03-activity-operation-ten-days-of-rain-darkseoul-ncomputer-networks-runni-11cf4ffa493a`
+- RELATED_TO -> operation: `date-2013-05-activity-south-korean-financial-companies-targeted-by-castov-nin-the-p-f1c2133793dc`
+- RELATED_TO -> operation: `date-2013-06-activity-darkseoul-cyberattacks-against-south-korea-continue-on-annive-c402aa3b94e2`
+- RELATED_TO -> operation: `date-2014-11-activity-operation-blockbuster-breach-of-sony-pictures-entertainment-n-4f4b9873a957`
+- RELATED_TO -> operation: `date-2015-06-activity-using-the-palo-alto-networks-autofocus-threat-intelligence-pl-69daeb2b46d3`
+- RELATED_TO -> operation: `date-2017-03-activity-the-blockbuster-sequel-nthis-recently-identified-activity-is-2a8a4cc54815`
+- RELATED_TO -> operation: `date-2017-05-activity-wannacry-ransomware-nthaicert-s-whitepaper-nhttps-www-dropbox-60d11fb6a0e3`
+- RELATED_TO -> operation: `date-2017-06-activity-we-analyzed-a-new-ratankba-variant-bkdr-ratankba-zael-a-disco-72be66de4fc4`
+- RELATED_TO -> operation: `date-2017-08-activity-the-blockbuster-saga-continues-nunit-42-researchers-at-palo-a-50b4e3ec5f26`
+- RELATED_TO -> operation: `date-2017-late-activity-several-financial-sector-and-a-casino-breaches-using-killdi-fa977754260c`
+- RELATED_TO -> operation: `date-2017-2018-activity-cryptocurrency-attacks-on-south-korean-exchanges-nhttps-www-295a541e177f`
+- RELATED_TO -> operation: `date-2018-01-activity-f-secure-s-investigation-revealed-that-a-system-administrator-f1d2cbe718d9`
+- RELATED_TO -> operation: `date-2018-03-activity-apt-attack-on-turkish-financial-sector-ntarget-turkish-financ-86aac7eb42dd`
+- RELATED_TO -> operation: `date-2018-04-activity-operation-ghostsecret-ntarget-the-impacted-organizations-are-ecd7919a3031`
+- RELATED_TO -> operation: `date-2018-04-activity-the-first-artefacts-we-found-relating-to-mata-were-used-aroun-7b237b3d8474`
+- RELATED_TO -> operation: `date-2018-08-activity-operation-applejeus-ntarget-cryptocurrency-exchange-nmethod-f-b0022d5c4974`
+- RELATED_TO -> operation: `date-2018-07-activity-operation-cryptocore-noperation-dangerous-password-noperation-9b3b2c783482`
+- RELATED_TO -> operation: `date-2018-summer-activity-our-investigation-into-the-dtrack-rat-actually-began-with-75f51fe80565`
+- RELATED_TO -> operation: `date-2018-10-activity-operation-sharpshooter-ntarget-87-organizations-in-many-diffe-f00995b59b59`
+- RELATED_TO -> operation: `date-2018-11-activity-more-attacks-on-cryptocurrency-businesses-ntarget-some-of-the-021f547d0da7`
+- RELATED_TO -> operation: `date-2019-03-activity-the-infamous-lazarus-threat-actor-group-has-been-found-target-2496a798a313`
+- RELATED_TO -> operation: `date-2019-03-activity-operation-applejeus-sequel-nas-a-result-of-our-ongoing-effort-241945d4bb17`
+- RELATED_TO -> operation: `date-2019-04-activity-hoplight-malware-campaign-nknown-as-hoplight-the-malware-is-a-e7a64ea7c987`
+- RELATED_TO -> operation: `date-2019-05-activity-north-korean-tunneling-tool-electricfish-nthis-report-provide-29f1eb4a81b7`
+- RELATED_TO -> operation: `date-2019-05-activity-hackers-associated-with-the-apt-lazarus-hidden-cobra-group-we-7aed2d77a909`
+- RELATED_TO -> operation: `date-2019-09-activity-operation-in-ter-caption-noperation-in-ter-caption-nat-the-en-f2716786f83a`
+- RELATED_TO -> operation: `date-2019-09-activity-lazarus-group-s-mata-framework-leveraged-to-deploy-tflower-ra-2ee2a5c50a06`
+- RELATED_TO -> operation: `date-2019-10-activity-dacls-the-dual-platform-rat-nhttps-blog-netlab-360-com-dacls-2ba3d4b8714a`
+- RELATED_TO -> operation: `date-2019-12-activity-the-deadly-planeswalker-how-the-trickbot-group-united-high-te-ca298c5b0e41`
+- RELATED_TO -> operation: `date-2020-activity-operation-north-star-nin-this-2020-campaign-mcafee-atr-discovere-11b9d5086f0a`
+- RELATED_TO -> operation: `date-2020-activity-operation-dream-job-nupon-infection-the-attackers-collected-inte-92c2d82501ab`
+- RELATED_TO -> operation: `date-2020-02-activity-lazarus-btc-changer-nhttps-www-group-ib-com-blog-btc-changer`
+- RELATED_TO -> operation: `date-2020-03-activity-lazarus-on-the-hunt-for-big-game-nhttps-securelist-com-lazaru-ab369c46f250`
+- RELATED_TO -> operation: `date-2020-04-activity-new-mac-variant-of-lazarus-dacls-rat-distributed-via-trojaniz-5bed17a8a67e`
+- RELATED_TO -> operation: `date-2020-04-activity-we-discovered-another-malware-cluster-named-cookietime-used-i-6b4a1d74a622`
+- RELATED_TO -> operation: `date-2020-06-activity-covid-19-relief-north-korea-hackers-lazarus-planning-massive-e65ab44096f4`
+- RELATED_TO -> operation: `date-2020-06-activity-eset-researchers-have-discovered-a-previously-undocumented-la-733064f18a27`
+- RELATED_TO -> operation: `date-2020-mid-activity-lazarus-targets-defense-industry-with-threatneedle-nhttps-ic-cbd51043b2ec`
+- RELATED_TO -> operation: `date-2020-08-activity-north-korean-hackers-are-targeting-israel-s-defense-sector-is-db225a22de67`
+- RELATED_TO -> operation: `date-2020-11-activity-eset-researchers-uncover-a-novel-lazarus-supply-chain-attack-33079211d910`
+- RELATED_TO -> operation: `date-2020-12-activity-as-the-covid-19-crisis-grinds-on-some-threat-actors-are-tryin-834d2a21ad4d`
+- RELATED_TO -> operation: `date-2021-01-activity-new-campaign-targeting-security-researchers-nhttps-blog-googl-7c682d91400f`
+- RELATED_TO -> operation: `date-2021-03-activity-lazarus-attack-activities-targeting-japan-vsingle-valeforbeta-516582ce4859`
+- RELATED_TO -> operation: `date-2021-03-activity-update-on-campaign-targeting-security-researchers-nhttps-blog-58b2e724f198`
+- RELATED_TO -> operation: `date-2021-spring-activity-lazarus-campaign-ttps-and-evolution-nhttps-cybersecurity-62dd91b49cdb`
+- RELATED_TO -> operation: `date-2021-autumn-activity-amazon-themed-campaigns-of-lazarus-in-the-netherlands-and-ea970e37e292`
+- RELATED_TO -> operation: `date-2021-06-activity-apt-actor-lazarus-attacks-defense-industry-develops-supply-ch-0c26a3039939`
+- RELATED_TO -> operation: `date-2021-11-activity-lazarus-hackers-target-researchers-with-trojanized-ida-pro-nh-cd7df4ce8309`
+- RELATED_TO -> operation: `date-2021-12-activity-lazarus-trojanized-defi-app-for-delivering-malware-nhttps-sec-ecc4d109de5b`
+- RELATED_TO -> operation: `date-2022-activity-analysis-report-on-lazarus-threat-group-s-volgmer-and-scout-malw-66e6c1615a18`
+- RELATED_TO -> operation: `date-2022-01-activity-north-korea-s-lazarus-apt-leverages-windows-update-client-git-10bd077600b4`
+- RELATED_TO -> operation: `date-2022-01-activity-lazarus-targets-chemical-sector-nhttps-symantec-enterprise-bl-174673ca65b0`
+- RELATED_TO -> operation: `date-2022-02-activity-operation-lolzarus-nqualys-threat-research-has-identified-a-n-b66c656f4d13`
+- RELATED_TO -> operation: `date-2022-02-activity-on-february-10-threat-analysis-group-discovered-two-distinct-53ab99dd58c9`
+- RELATED_TO -> operation: `date-2022-early-activity-tracing-state-aligned-activity-targeting-journalists-media-37dbd768e908`
+- RELATED_TO -> operation: `date-2022-02-activity-lazarus-and-the-tale-of-three-rats-nhttps-blog-talosintellige-4f566f010791`
+- RELATED_TO -> operation: `date-2022-02-activity-magicrat-lazarus-latest-gateway-into-victim-networks-nhttps-b-3d9e22e3ccb4`
+- RELATED_TO -> operation: `date-2022-03-activity-a-hacker-stole-625-million-from-the-blockchain-behind-nft-gam-05bd83e9abad`
+- RELATED_TO -> operation: `date-2022-04-activity-lazarus-group-exploiting-log4shell-vulnerability-nukesped-nht-d6a55b2575a9`
+- RELATED_TO -> operation: `date-2022-05-activity-lazarus-group-exploits-zero-day-vulnerability-to-hack-south-k-b0edc5918d48`
+- RELATED_TO -> operation: `date-2022-06-activity-north-korea-accused-of-orchestrating-100-million-harmony-cryp-a7c452d2570a`
+- RELATED_TO -> operation: `date-2022-06-activity-stealing-the-lightshow-nhttps-www-mandiant-com-resources-blog-5d6d45ca4482`
+- RELATED_TO -> operation: `date-2022-06-activity-zinc-weaponizing-open-source-software-nhttps-www-microsoft-co-e84cb4a4fe45`
+- RELATED_TO -> operation: `date-2022-06-activity-uyer-eware-fake-cryptocurrency-applications-serving-as-front-afb581a5e02b`
+- RELATED_TO -> operation: `date-2022-07-activity-lazarus-and-the-tale-of-three-rats-nhttps-blog-talosintellige-d96398892102`
+- RELATED_TO -> operation: `date-2022-08-activity-debridge-finance-crypto-platform-targeted-by-lazarus-hackers-467e76b1dae4`
+- RELATED_TO -> operation: `date-2022-08-activity-lazarus-operation-in-ter-ception-targets-macos-users-dreaming-4a4412bcb1d3`
+- RELATED_TO -> operation: `date-2022-08-activity-operation-no-pineapple-nnorth-korean-hackers-stole-research-d-446f361fe0b1`
+- RELATED_TO -> operation: `date-2022-09-activity-slowmist-investigation-of-north-korean-apt-s-large-scale-phis-85f0c3fa8be5`
+- RELATED_TO -> operation: `date-2022-09-activity-lazarus-and-the-fudmodule-rootkit-beyond-byovd-with-an-admin-2f8b91930ca1`
+- RELATED_TO -> operation: `date-2022-late-activity-dprk-using-unpatched-zimbra-devices-to-spy-on-researchers-n-8d1a84da8b82`
+- RELATED_TO -> operation: `date-2022-late-activity-3cx-software-supply-chain-compromise-initiated-by-a-prior-s-6cca428e2d96`
+- RELATED_TO -> operation: `date-2022-late-activity-north-korean-hackers-linked-to-defense-sector-supply-chain-bb352cfdf098`
+- RELATED_TO -> operation: `date-2022-11-activity-dprk-hacking-groups-breach-south-korean-defense-contractors-n-694443993f74`
+- RELATED_TO -> operation: `date-2023-early-activity-lazarus-group-s-infrastructure-reuse-leads-to-discovery-of-44ec1ae92ff6`
+- RELATED_TO -> operation: `date-2023-early-activity-lazarus-group-exploits-manageengine-vulnerability-to-deplo-10a4fa8a6c78`
+- RELATED_TO -> operation: `date-2023-03-activity-more-evidence-links-3cx-supply-chain-attack-to-north-korean-h-6f434aad3721`
+- RELATED_TO -> operation: `date-2023-03-activity-linux-malware-strengthens-links-between-lazarus-and-the-3cx-s-6c003a98f31a`
+- RELATED_TO -> operation: `date-2023-03-activity-lazarus-luring-employees-with-trojanized-coding-challenges-th-123895867c09`
+- RELATED_TO -> operation: `date-2023-05-activity-lazarus-group-targeting-windows-iis-web-servers-nhttps-asec-a-31ee028350f6`
+- RELATED_TO -> operation: `date-2023-06-activity-north-korea-s-lazarus-group-likely-responsible-for-35-million-c62c399c5d4f`
+- RELATED_TO -> operation: `date-2023-06-activity-lazarus-threat-group-exploiting-vulnerability-of-korean-finan-b1fe54b628ae`
+- RELATED_TO -> operation: `date-2023-07-activity-north-korea-leverages-saas-provider-in-a-targeted-supply-chai-b9cb036c21c0`
+- RELATED_TO -> operation: `date-2023-07-activity-security-alert-social-engineering-campaign-targets-technology-e7dbd7ffc7f5`
+- RELATED_TO -> operation: `date-2023-07-activity-lazarus-threat-group-attacking-windows-servers-to-use-as-malw-5c8bc0804255`
+- RELATED_TO -> operation: `date-2023-07-activity-coinspaid-blames-lazarus-hackers-for-theft-of-37-300-000-in-c-c5e3329fd218`
+- RELATED_TO -> operation: `date-2023-07-activity-lazarus-hackers-linked-to-60-million-alphapo-cryptocurrency-h-0c423628bd7f`
+- RELATED_TO -> operation: `date-2023-07-activity-a-cascade-of-compromise-unveiling-lazarus-new-campaign-nhttps-e08a97dd3620`
+- RELATED_TO -> operation: `date-2023-08-activity-vmconnect-malicious-pypi-packages-imitate-popular-open-source-143f34f0f613`
+- RELATED_TO -> operation: `date-2023-09-activity-fbi-identifies-lazarus-group-cyber-actors-as-responsible-for-bb799a9d4e12`
+- RELATED_TO -> operation: `date-2023-09-activity-coinex-confirms-hack-after-31-million-in-cryptocurrency-alleg-cd627a452658`
+- RELATED_TO -> operation: `date-2023-10-activity-multiple-north-korean-threat-actors-exploiting-the-teamcity-c-ab074db48a66`
+- RELATED_TO -> operation: `date-2023-10-activity-operation-dream-magic-nhttps-asec-ahnlab-com-en-57736`
+- RELATED_TO -> operation: `date-2023-10-activity-elastic-catches-dprk-passing-out-kandykorn-nhttps-www-elastic-750bd04c95a7`
+- RELATED_TO -> operation: `date-2023-10-activity-diamond-sleet-supply-chain-compromise-distributes-a-modified-14bc10f2afe0`
+- RELATED_TO -> operation: `date-2024-01-activity-lazarus-group-uses-the-dll-side-loading-technique-nhttps-asec-e0e1ece5d847`
+- RELATED_TO -> operation: `date-2024-02-activity-new-malicious-pypi-packages-used-by-lazarus-nhttps-blogs-jpce-03f30a476552`
+- RELATED_TO -> operation: `date-2024-02-activity-slow-pisces-targets-developers-with-coding-challenges-and-int-2fed47d81101`
+- RELATED_TO -> operation: `date-2024-05-activity-the-crypto-game-of-lazarus-apt-investors-vs-zero-days-nhttps-b8f4bcbefbaf`
+- RELATED_TO -> operation: `date-2024-05-activity-fbi-links-north-korean-hackers-to-308-million-crypto-heist-nh-87d97e1ec2fb`
+- RELATED_TO -> operation: `date-2024-06-activity-fake-recruiter-coding-tests-target-devs-with-malicious-python-43a2a4712ab7`
+- RELATED_TO -> operation: `date-2024-06-activity-an-offer-you-can-refuse-unc2970-backdoor-deployment-using-tro-7db0fef39bbc`
+- RELATED_TO -> operation: `date-2024-08-activity-north-korean-threat-actor-citrine-sleet-exploiting-chromium-z-d94de6d52598`
+- RELATED_TO -> operation: `date-2024-09-activity-gleaming-pisces-poisoned-python-packages-campaign-delivers-po-0f4112311538`
+- RELATED_TO -> operation: `date-2024-10-activity-radiant-links-50-million-crypto-heist-to-north-korean-hackers-e413c81dc6df`
+- RELATED_TO -> operation: `date-2024-11-activity-operation-synchole-noperation-synchole-lazarus-apt-goes-back-8f7c70d3339d`
+- RELATED_TO -> operation: `date-2025-01-activity-operation-99-nnorth-korean-state-sponsored-supply-chain-attac-2352fc04cf5a`
+- RELATED_TO -> operation: `date-2025-01-activity-operation-phantom-circuit-noperation-phantom-circuit-north-ko-ab3610ce3b88`
+- RELATED_TO -> operation: `date-2025-01-activity-operation-marstech-mayhem-nlazarus-group-s-open-source-trap-n-5b457951daa0`
+- RELATED_TO -> operation: `date-2025-02-activity-north-korean-hackers-linked-to-1-5-billion-bybit-crypto-heist-71eddfd4e697`
+- RELATED_TO -> operation: `date-2025-04-activity-beyond-the-pond-phish-unraveling-lazarus-group-s-evolving-tac-38a2f2d3f10c`
+- RELATED_TO -> operation: `date-2025-05-activity-bitopro-exchange-links-lazarus-hackers-to-11-million-crypto-h-3295e6e36455`
+- TARGETS -> sector: `aerospace`
+- TARGETS -> sector: `defense`
+- TARGETS -> sector: `energy`
+- TARGETS -> sector: `engineering`
+- TARGETS -> sector: `financial`
+- TARGETS -> sector: `government`
+- TARGETS -> sector: `healthcare`
+- TARGETS -> sector: `media`
+- TARGETS -> sector: `shipping-and-logistics`
+- TARGETS -> sector: `technology`
+- TARGETS -> sector: `bitcoin-exchanges`
+- OPERATES_IN -> country: `north-korea`
+

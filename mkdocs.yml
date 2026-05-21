@@ -1,0 +1,23 @@
+site_name: ThreatWiki
+site_description: Local-first Cyber Threat Intelligence Knowledge Base
+site_dir: site
+
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - Threat Actors: actors/index.md
+  - Malware: malware/index.md
+  - Tools: tools/index.md
+  - Operations: operations/index.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+
+docs_dir: wiki/pages

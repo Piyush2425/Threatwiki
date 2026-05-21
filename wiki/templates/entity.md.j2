@@ -1,0 +1,118 @@
+# {{ entity.name }}
+
+## Aliases
+{% if entity.aliases %}
+{% for a in entity.aliases %}
+- {{ a }}
+{% endfor %}
+{% else %}
+- None
+{% endif %}
+
+## Description
+{{ entity.description or "No description available." }}
+
+## Motivation
+{% if entity.motivation %}
+{% for m in entity.motivation %}
+- {{ m }}
+{% endfor %}
+{% else %}
+- Unknown
+{% endif %}
+
+## Known Tools
+{% if actor_tool_rows %}
+{% for row in actor_tool_rows %}
+- [{{ row.tool_name }}](../tools/{{ row.tool_id }}.md) (used by {{ row.actor_count }} threat actors)
+{% endfor %}
+{% elif entity.tools %}
+{% for t in entity.tools %}
+- {{ t }}
+{% endfor %}
+{% else %}
+- None
+{% endif %}
+
+{% if entity.type == "threat_actor" %}
+## Threat Actor Interconnection Index
+{% if actor_tool_rows %}
+{% for row in actor_tool_rows[:20] %}
+- **[{{ row.tool_name }}](../tools/{{ row.tool_id }}.md)**: used by **{{ row.actor_count }}** threat actors.
+{% if row.related_actors %}
+  Other groups using this tool:
+{% for ra in row.related_actors[:8] %}
+  - [{{ ra.actor_name }}](../actors/{{ ra.actor_id }}.md)
+{% endfor %}
+{% if row.related_actors_more_count > 0 %}
+  - +{{ row.related_actors_more_count }} more groups
+{% endif %}
+{% else %}
+  Other groups using this tool:
+  - None
+{% endif %}
+{% endfor %}
+{% if actor_tool_rows|length > 20 %}
+- +{{ actor_tool_rows|length - 20 }} more tools
+{% endif %}
+{% else %}
+- None
+{% endif %}
+{% endif %}
+
+## Related Groups
+{% for r in relationships if r.target_type == "threat_actor" %}
+- {{ r.target_id }}
+{% else %}
+- None
+{% endfor %}
+
+## Operations
+{% if entity.operations %}
+{% for op in entity.operations %}
+- {{ op }}
+{% endfor %}
+{% else %}
+- None
+{% endif %}
+
+## Countries
+- {{ entity.country or "Unknown" }}
+
+## Sectors
+{% if entity.sectors %}
+{% for s in entity.sectors %}
+- {{ s }}
+{% endfor %}
+{% else %}
+- None
+{% endif %}
+
+## References
+{% if entity.references %}
+{% for ref in entity.references %}
+- {{ ref }}
+{% endfor %}
+{% else %}
+- None
+{% endif %}
+
+## Graph Relationships
+{% if relationships %}
+{% for rel in relationships %}
+- {{ rel.relation_type }} -> {{ rel.target_type }}: `{{ rel.target_id }}`
+{% endfor %}
+{% else %}
+- None
+{% endif %}
+
+{% if entity.type == "tool" %}
+## Used By Threat Actors ({{ tool_actor_rows | length }})
+{% if tool_actor_rows %}
+{% for row in tool_actor_rows %}
+- [{{ row.actor_name }}](../actors/{{ row.actor_id }}.md)
+{% endfor %}
+{% else %}
+- None
+{% endif %}
+{% endif %}

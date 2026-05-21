@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+venv/
+
+# Local env
+.env
+
+# Build/docs
+site/
+
+# Logs/exports artifacts
+logs/*.log
+data/processed/*.json
+data/exports/*.json
+data/exports/*.csv
+
+# Neo4j/Postgres local data
+.pgdata/
+.neo4j/

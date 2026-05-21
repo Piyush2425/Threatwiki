@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ThreatWiki Graph Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="https://unpkg.com/cytoscape@3.30.2/dist/cytoscape.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>ThreatWiki Graph Explorer</h1>
+      <p>Threat actors and connected tools from ETDA intelligence.</p>
+    </div>
+    <div class="status" id="status">Loading graph...</div>
+  </header>
+
+  <section class="controls">
+    <label>
+      Search actor/tool
+      <input id="searchInput" type="text" placeholder="e.g., Putter Panda, APT 2 or 3PARA RAT" />
+    </label>
+
+    <label>
+      Show top shared tools
+      <input id="topToolsInput" type="number" min="0" value="0" />
+      <small>0 = all tools</small>
+    </label>
+
+    <label>
+      Expansion hops
+      <select id="hopSelect">
+        <option value="1">1 hop</option>
+        <option value="2" selected>2 hops</option>
+        <option value="3">3 hops</option>
+      </select>
+      <small>For search-focused interconnections</small>
+    </label>
+
+    <label>
+      Layout
+      <select id="layoutSelect">
+        <option value="cose" selected>Force (cose)</option>
+        <option value="concentric">Concentric</option>
+        <option value="grid">Grid</option>
+      </select>
+    </label>
+
+    <button id="applyBtn">Apply</button>
+    <button id="resetBtn">Reset</button>
+    <button id="execBtn">Executive Mode</button>
+    <button id="explorerBtn">Explorer Mode</button>
+  </section>
+
+  <section class="stats" id="stats"></section>
+
+  <main>
+    <div id="cy"></div>
+    <aside id="details">
+      <h2>Node Details</h2>
+      <div id="detailsBody">Click a node to inspect connections.</div>
+    </aside>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

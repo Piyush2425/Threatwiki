@@ -1,0 +1,354 @@
+# LockBit Gang
+
+## Aliases
+- Bitwise Spider
+
+## Description
+(Bleeping Computer) LockBit ransomware takes as little as five minutes to deploy the encryption routine on target systems once it lands on the victim network.
+
+Joining the ransomware-as-a-service (RaaS) business in September 2019, LockBit is atypical in that it’s driven by automated processes for quick spreading across the victim network, identifying valuable systems and locking them up.
+
+LockBit attacks leave few traces for forensic analysis as the malware loads into the system memory, with logs and supporting files removed upon execution.
+
+## Motivation
+- Financial gain
+
+## Known Tools
+- [Mimikatz](../tools/mimikatz.md) (used by 62 threat actors)
+- [PsExec](../tools/psexec.md) (used by 31 threat actors)
+- [EmpireProject](../tools/empireproject.md) (used by 10 threat actors)
+- [CrackMapExec](../tools/crackmapexec.md) (used by 3 threat actors)
+- [3AM](../tools/3am.md) (used by 1 threat actors)
+- [LockBit](../tools/lockbit.md) (used by 1 threat actors)
+
+## Threat Actor Interconnection Index
+- **[Mimikatz](../tools/mimikatz.md)**: used by **62** threat actors.
+  Other groups using this tool:
+  - [ALPHV, BlackCat Gang](../actors/alphv-blackcat-gang.md)
+  - [APT 20, Violin Panda](../actors/apt-20-violin-panda.md)
+  - [APT 29, Cozy Bear, The Dukes](../actors/apt-29-cozy-bear-the-dukes.md)
+  - [APT 32, OceanLotus, SeaLotus](../actors/apt-32-oceanlotus-sealotus.md)
+  - [APT 33, Elfin, Magnallium](../actors/apt-33-elfin-magnallium.md)
+  - [APT 41](../actors/apt-41.md)
+  - [AVIVORE](../actors/avivore.md)
+  - [Boss Spider, Gold Lowell](../actors/boss-spider-gold-lowell.md)
+  - +53 more groups
+- **[PsExec](../tools/psexec.md)**: used by **31** threat actors.
+  Other groups using this tool:
+  - [Allanite](../actors/allanite.md)
+  - [ALPHV, BlackCat Gang](../actors/alphv-blackcat-gang.md)
+  - [Antlion](../actors/antlion.md)
+  - [APT 20, Violin Panda](../actors/apt-20-violin-panda.md)
+  - [Boss Spider, Gold Lowell](../actors/boss-spider-gold-lowell.md)
+  - [Carbanak, Anunak](../actors/carbanak-anunak.md)
+  - [CostaRicto](../actors/costaricto.md)
+  - [Dalbit](../actors/dalbit.md)
+  - +22 more groups
+- **[EmpireProject](../tools/empireproject.md)**: used by **10** threat actors.
+  Other groups using this tool:
+  - [APT 19, Deep Panda, C0d0so0](../actors/apt-19-deep-panda-c0d0so0.md)
+  - [APT 33, Elfin, Magnallium](../actors/apt-33-elfin-magnallium.md)
+  - [CopyKittens, Slayer Kitten](../actors/copykittens-slayer-kitten.md)
+  - [FIN10](../actors/fin10.md)
+  - [Indrik Spider](../actors/indrik-spider.md)
+  - [LazyScripter](../actors/lazyscripter.md)
+  - [MuddyWater, Seedworm, TEMP.Zagros, Static Kitten](../actors/muddywater-seedworm-temp-zagros-static-kitten.md)
+  - [Turla, Waterbug, Venomous Bear](../actors/turla-waterbug-venomous-bear.md)
+  - +1 more groups
+- **[CrackMapExec](../tools/crackmapexec.md)**: used by **3** threat actors.
+  Other groups using this tool:
+  - [Energetic Bear, Dragonfly](../actors/energetic-bear-dragonfly.md)
+  - [MuddyWater, Seedworm, TEMP.Zagros, Static Kitten](../actors/muddywater-seedworm-temp-zagros-static-kitten.md)
+- **[3AM](../tools/3am.md)**: used by **1** threat actors.
+  Other groups using this tool:
+  - None
+- **[LockBit](../tools/lockbit.md)**: used by **1** threat actors.
+  Other groups using this tool:
+  - None
+
+## Related Groups
+- None
+
+## Operations
+- {'date': '2020-05', 'activity': 'LockBit ransomware self-spreads to quickly encrypt 225 systems\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-self-spreads-to-quickly-encrypt-225-systems/'}
+- {'date': '2020-08', 'activity': 'Interpol: Lockbit ransomware attacks affecting American SMBs\nhttps://www.bleepingcomputer.com/news/security/interpol-lockbit-ransomware-attacks-affecting-american-smbs/'}
+- {'date': '2020-09', 'activity': 'LockBit ransomware launches data leak site to double-extort victims\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-launches-data-leak-site-to-double-extort-victims/'}
+- {'date': '2020-12', 'activity': 'Ransomware hits helicopter maker Kopter\nhttps://www.zdnet.com/article/ransomware-hits-helicopter-maker-kopter/'}
+- {'date': '2021-04', 'activity': 'UK rail network Merseyrail likely hit by Lockbit ransomware\nhttps://www.bleepingcomputer.com/news/security/uk-rail-network-merseyrail-likely-hit-by-lockbit-ransomware/'}
+- {'date': '2021-06', 'activity': 'LockBit Resurfaces With Version 2.0 Ransomware Detections in Chile, Italy, Taiwan, UK\nhttps://www.trendmicro.com/en_us/research/21/h/lockbit-resurfaces-with-version-2-0-ransomware-detections-in-chi.html'}
+- {'date': '2021-08', 'activity': 'Energy group ERG reports minor disruptions after ransomware attack\nhttps://www.bleepingcomputer.com/news/security/energy-group-erg-reports-minor-disruptions-after-ransomware-attack/'}
+- {'date': '2021-08', 'activity': 'LockBit ransomware recruiting insiders to breach corporate networks\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-recruiting-insiders-to-breach-corporate-networks/'}
+- {'date': '2021-08', 'activity': 'LockBit 2.0 ransomware incidents in Australia\nhttps://www.cyber.gov.au/acsc/view-all-content/alerts/lockbit-20-ransomware-incidents-australia'}
+- {'date': '2021-08', 'activity': 'Accenture confirms hack after LockBit ransomware data leak threats\nhttps://www.bleepingcomputer.com/news/security/accenture-confirms-hack-after-lockbit-ransomware-data-leak-threats/'}
+- {'date': '2021-08', 'activity': 'LockBit Ransomware Wants to Hire Your Employees\nhttps://www.cybereason.com/blog/lockbit-ransomware-wants-to-hire-your-employees'}
+- {'date': '2021-08', 'activity': 'Bangkok Air confirms passenger PII leak after ransomware attack\nhttps://therecord.media/bangkok-air-confirms-passenger-pii-leak-after-ransomware-attack/'}
+- {'date': '2021-09', 'activity': 'LockBit 2.0: Ransomware Attacks Surge After Successful Affiliate Recruitment\nhttps://securityintelligence.com/posts/lockbit-ransomware-attacks-surge-affiliate-recruitment/'}
+- {'date': '2021-10', 'activity': 'LockBit 2.0 ransomware hit Israeli defense firm E.M.I.T. Aviation Consulting\nhttps://securityaffairs.co/wordpress/122892/cyber-crime/e-m-i-t-aviation-consulting-ransomware.html'}
+- {'date': '2021-11', 'activity': 'BlackMatter ransomware moves victims to LockBit after shutdown\nhttps://www.bleepingcomputer.com/news/security/blackmatter-ransomware-moves-victims-to-lockbit-after-shutdown/'}
+- {'date': '2022-01', 'activity': 'Infamous ransomware group claims it hacked France’s Justice Ministry\nhttps://www.politico.eu/article/infamous-ransomware-group-claims-it-hacked-frances-justice-ministry/'}
+- {'date': '2022-01', 'activity': 'LockBit ransomware gang claims PayBito crypto exchange as new victim\nhttps://www.hackread.com/lockbit-ransomware-paybito-crypto-exchange-hack/'}
+- {'date': '2022-02', 'activity': 'Bridgestone Americas confirms ransomware attack, LockBit leaks data\nhttps://www.bleepingcomputer.com/news/security/bridgestone-americas-confirms-ransomware-attack-lockbit-leaks-data/'}
+- {'date': '2022-02', 'activity': "Russia-Linked LockBit Gang Attacks an MSP and Two Manufacturers Using the Targets' RMM Tools to Infect Downstream Customers and Employees with Ransomware\nhttps://www.esentire.com/blog/russia-linked-lockbit-ransomware-gang-attacks-an-msp-and-two-manufacturers-using-the-targets-rmm-tools-to-infect-downstream-customers-and-employees-with-ransomware"}
+- {'date': '2022-03', 'activity': 'Rail giant Wabtec discloses data breach after Lockbit ransomware attack\nhttps://www.bleepingcomputer.com/news/security/rail-giant-wabtec-discloses-data-breach-after-lockbit-ransomware-attack/'}
+- {'date': '2022-04', 'activity': 'Rio de Janeiro finance department hit with LockBit ransomware\nhttps://therecord.media/rio-de-janeiro-finance-department-hit-with-lockbit-ransomware/'}
+- {'date': '2022-04', 'activity': 'Lockbit, Hive, and BlackCat attack automotive supplier in triple ransomware attack\nhttps://news.sophos.com/en-us/2022/08/10/lockbit-hive-and-blackcat-attack-automotive-supplier-in-triple-ransomware-attack/'}
+- {'date': '2022-05', 'activity': 'LockBit 2.0 posted a notice to the dark web portal it uses to identify and extort its victims saying it had files from the Bulgarian State Agency for Refugees under the Council of Ministers.\nhttps://www.cyberscoop.com/lockbit-ransomware-attack-bulgarian-refugee-agency/'}
+- {'date': '2022-05', 'activity': 'Canadian fighter jet training company investigating ransomware attack\nhttps://therecord.media/top-aces-ransomware-attack-lockbit/'}
+- {'date': '2022-05', 'activity': 'Foxconn confirms ransomware attack disrupted production in Mexico\nhttps://www.bleepingcomputer.com/news/security/foxconn-confirms-ransomware-attack-disrupted-production-in-mexico/'}
+- {'date': '2022-06', 'activity': 'Mandiant: “No evidence” we were hacked by LockBit ransomware\nhttps://www.bleepingcomputer.com/news/security/mandiant-no-evidence-we-were-hacked-by-lockbit-ransomware/'}
+- {'date': '2022-06', 'activity': 'LockBit Ransomware Disguised as Copyright Claim E-mail Being Distributed\nhttps://asec.ahnlab.com/en/35822/'}
+- {'date': '2022-06', 'activity': 'LockBit claims ransomware attack on security giant Entrust, leaks data\nhttps://www.bleepingcomputer.com/news/security/lockbit-claims-ransomware-attack-on-security-giant-entrust-leaks-data/'}
+- {'date': '2022-06', 'activity': 'LockBit 3.0 introduces the first ransomware bug bounty program\nhttps://www.bleepingcomputer.com/news/security/lockbit-30-introduces-the-first-ransomware-bug-bounty-program/'}
+- {'date': '2022-07', 'activity': 'French telecom company La Poste Mobile struggling to recover from ransomware attack\nhttps://therecord.media/french-telecom-company-la-poste-mobile-struggling-to-recover-from-ransomware-attack/'}
+- {'date': '2022-07', 'activity': 'Ransomware gang now lets you search their stolen data\nhttps://www.bleepingcomputer.com/news/security/ransomware-gang-now-lets-you-search-their-stolen-data/'}
+- {'date': '2022-07', 'activity': 'LockBit claims ransomware attack on Italian tax agency\nhttps://www.bleepingcomputer.com/news/security/lockbit-claims-ransomware-attack-on-italian-tax-agency/'}
+- {'date': '2022-07', 'activity': 'The prolific Lockbit ransomware gang appears to have claimed another two scalps in recent days: the Canadian town of St Marys and the Italian tax agency.\nhttps://www.infosecurity-magazine.com/news/lockbit-ramps-up-attacks-on-public/'}
+- {'date': '2022-08', 'activity': 'LockBit ransomware gang gets aggressive with triple-extortion tactic\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-gang-gets-aggressive-with-triple-extortion-tactic/'}
+- {'date': '2022-09', 'activity': 'LockBit updates leak site with post about Sud-Francilien hospital\nhttps://www.databreaches.net/lockbit-updates-leak-site-with-post-about-sud-francilien-hospital/'}
+- {'date': '2022-09', 'activity': 'Virginia County Confirms Personal Information Stolen in Ransomware Attack\nhttps://www.securityweek.com/virginia-county-confirms-personal-information-stolen-ransomware-attack'}
+- {'date': '2022-10', 'activity': 'Microsoft Exchange servers hacked to deploy LockBit ransomware\nhttps://www.bleepingcomputer.com/news/security/microsoft-exchange-servers-hacked-to-deploy-lockbit-ransomware/'}
+- {'date': '2022-10', 'activity': 'Japanese tech firm Oomiya hit by LockBit 3.0. Multiple supply chains potentially impacted\nhttps://securityaffairs.co/wordpress/137243/cyber-crime/oomiya-lockbit-3-0-ransomware.html'}
+- {'date': '2022-10', 'activity': 'Pendragon car dealer refuses $60 million LockBit ransomware demand\nhttps://www.bleepingcomputer.com/news/security/pendragon-car-dealer-refuses-60-million-lockbit-ransomware-demand/'}
+- {'date': '2022-11', 'activity': 'LockBit ransomware claims attack on Continental automotive giant\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-claims-attack-on-continental-automotive-giant/'}
+- {'date': '2022-11', 'activity': 'LockBit 3.0 gang claims to have stolen data from Kearney & Company\nhttps://securityaffairs.co/wordpress/138136/cyber-crime/lockbit-ransomware-kearney-company.html'}
+- {'date': '2022-11', 'activity': "LockBit 3.0 Says It's Holding a Canadian City for Ransom\nhttps://www.bankinfosecurity.com/lockbit-30-says-its-holding-canadian-city-for-ransom-a-20529"}
+- {'date': '2022-11', 'activity': 'LockBit takes credit for November ransomware attack on Sacramento PBS station\nhttps://therecord.media/lockbit-takes-credit-kvie-pbs-ransomware/'}
+- {'date': '2022-12', 'activity': "LockBit claims attack on California's Department of Finance\nhttps://www.bleepingcomputer.com/news/security/lockbit-claims-attack-on-californias-department-of-finance/"}
+- {'date': '2022-12', 'activity': 'LockBit ransomware used in attack on Ohio town’s court, police department and more\nhttps://therecord.media/lockbit-ransomware-group-attacks-ohio-towns-court-police-department-and-more/'}
+- {'date': '2022-12', 'activity': 'Port of Lisbon website still down as LockBit gang claims cyberattack\nhttps://therecord.media/port-of-lisbon-website-still-down-as-lockbit-gang-claims-cyberattack/'}
+- {'date': '2022-12', 'activity': 'LockBit 3.0 gives Sick Kids free decryptor, claims to ban partner who attacked them\nhttps://www.databreaches.net/breaking-lockbit-3-0-gives-sick-kids-free-decryptor-claims-to-ban-partner-who-attacked-them/'}
+- {'date': '2022-12', 'activity': 'Los Angeles’ Housing Authority hit by LockBit\nhttps://www.databreaches.net/los-angeles-housing-authority-hit-by-lockbit-claim/'}
+- {'date': '2023-01', 'activity': 'LockBit ransomware gang claims Royal Mail cyberattack\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-gang-claims-royal-mail-cyberattack/'}
+- {'date': '2023-01', 'activity': "LockBit ransomware goes 'Green,' uses new Conti-based encryptor\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-goes-green-uses-new-conti-based-encryptor/"}
+- {'date': '2023-02', 'activity': 'LockBit gang takes credit for attack on water utility in Portugal\nhttps://therecord.media/porto-portugal-water-utility-cyberattack-lockbit'}
+- {'date': '2023-02', 'activity': 'Washington state public bus system confirms ransomware attack\nhttps://therecord.media/pierce-transit-washington-ransomware-attack-lockbit'}
+- {'date': '2023-02', 'activity': 'LockBit ransomware gang now also claims City of Oakland breach\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-gang-now-also-claims-city-of-oakland-breach/'}
+- {'date': '2023-02', 'activity': 'LockBit Green and phishing that targets organizations\nhttps://securelist.com/crimeware-report-lockbit-switchsymb/110068/'}
+- {'date': '2023-03', 'activity': "LockBit brags: We'll leak thousands of SpaceX blueprints stolen from supplier\nhttps://www.theregister.com/2023/03/13/lockbit_spacex_ransomware/"}
+- {'date': '2023-03', 'activity': 'LockBit ransomware claims Essendant attack, company says “network outage”\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-claims-essendant-attack-company-says-network-outage-/'}
+- {'date': '2023-03', 'activity': 'Data stolen from Florida sheriff’s office leaked by LockBit ransomware group\nhttps://therecord.media/florida-sheriff-data-leak-lockbit-ransomware'}
+- {'date': '2023-03', 'activity': 'LockBit leaks data stolen from the South Korean National Tax Service\nhttps://securityaffairs.com/144342/cyber-crime/lockbit-south-korean-national-tax-service.html'}
+- {'date': '2023-04', 'activity': 'Darktrace: Investigation found no evidence of LockBit breach\nhttps://www.bleepingcomputer.com/news/security/darktrace-investigation-found-no-evidence-of-lockbit-breach/'}
+- {'date': '2023-04', 'activity': 'LockBit ransomware encryptors found targeting Mac devices\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-encryptors-found-targeting-mac-devices/'}
+- {'date': '2023-04', 'activity': 'Microsoft: Clop and LockBit ransomware behind PaperCut server hacks\nhttps://www.bleepingcomputer.com/news/security/microsoft-clop-and-lockbit-ransomware-behind-papercut-server-hacks/'}
+- {'date': '2023-04', 'activity': 'LockBit 3.0 Leaks 600 GBs of Data Stolen From Indian Lender\nhttps://www.bankinfosecurity.com/lockbit-30-leaks-600-gbs-data-stolen-from-indian-lender-a-22010'}
+- {'date': '2023-04', 'activity': 'Royal Dutch Football Association says hackers stole employee data\nhttps://therecord.media/netherlands-dutch-football-association-cyberattack-soccer\nhttps://therecord.media/dutch-football-association-paid-ransom-lockbit'}
+- {'date': '2023-05', 'activity': "LockBit Leaks 1.5TB of Data Stolen From Indonesia's BSI Bank\nhttps://www.bankinfosecurity.com/lockbit-leaks-15tb-data-stolen-from-indonesias-bsi-bank-a-22110"}
+- {'date': '2023-05', 'activity': 'Kyocera AVX says ransomware attack impacted 39,000 individuals\nhttps://www.bleepingcomputer.com/news/security/kyocera-avx-says-ransomware-attack-impacted-39-000-individuals/'}
+- {'date': '2023-06', 'activity': 'Zipper giant YKK confirms cyberattack targeted U.S. networks\nhttps://therecord.media/ykk-zipper-manufacturer-cyberattack-us-operations'}
+- {'date': '2023-06', 'activity': 'TSMC denies LockBit hack as ransomware gang demands $70 million\nhttps://www.bleepingcomputer.com/news/security/tsmc-denies-lockbit-hack-as-ransomware-gang-demands-70-million/'}
+- {'date': '2023-07', 'activity': 'Wisconsin county dealing with ‘catastrophic software failure’; California city declares ransomware emergency\nhttps://therecord.media/wisconsin-county-dealing-with-software-failure'}
+- {'date': '2023-07', 'activity': 'Russia-linked cybercriminals target school for children with learning difficulties\nhttps://therecord.media/russian-cybercriminals-target-uk-school'}
+- {'date': '2023-08', 'activity': 'The LockBit ransomware group threatens to leak medical data of cancer patients stolen from Varian Medical Systems\nhttps://securityaffairs.com/149307/cyber-crime/varian-medical-systems-lockbit-ransomware.html'}
+- {'date': '2023-08', 'activity': 'Sensitive Data about UK Military Sites Potentially Leaked by LockBit\nhttps://www.infosecurity-magazine.com/news/sensitive-data-uk-army-potentially/'}
+- {'date': '2023-08', 'activity': 'California city investigating data theft after ransomware group’s claims\nhttps://therecord.media/california-city-el-cerrito-investigates-data-theft-lockbit'}
+- {'date': '2023-08', 'activity': 'Siemens Healthineers responds to alleged data theft by LockBit ransomware gang\nhttps://therecord.media/siemens-healthineers-alleged-ransomware-incident-lockbit'}
+- {'date': '2023-08', 'activity': 'Spain warns of LockBit Locker ransomware phishing attacks\nhttps://www.bleepingcomputer.com/news/security/spain-warns-of-lockbit-locker-ransomware-phishing-attacks/'}
+- {'date': '2023-08', 'activity': 'Montreal electricity organization latest victim in LockBit ransomware spree\nhttps://therecord.media/montreal-electricity-organization-lockbit-victim'}
+- {'date': '2023-08', 'activity': 'The LockBit ransomware gang claims to have breached the Commission des services electriques de Montréal (CSEM)\nhttps://securityaffairs.com/150247/cyber-crime/lockbit-ransomware-csem.html'}
+- {'date': '2023-08', 'activity': 'Under Siege: Rapid7-Observed Exploitation of Cisco ASA SSL VPNs\nhttps://www.rapid7.com/blog/post/2023/08/29/under-siege-rapid7-observed-exploitation-of-cisco-asa-ssl-vpns/'}
+- {'date': '2023-09', 'activity': 'CDW data to be leaked next week after negotiations with LockBit break down\nhttps://www.theregister.com/2023/10/06/cdw_lockbit_negotiations/'}
+- {'date': '2023-09', 'activity': 'Alleged LockBit attack shuts down city networks in Seville\nhttps://therecord.media/lockbit-cyberattack-shuts-down-networks-in-seville-spain'}
+- {'date': '2023-09', 'activity': 'Virginia school district open despite LockBit ransomware attack\nhttps://therecord.media/virginia-school-district-open-lockbit'}
+- {'date': '2023-09', 'activity': '3AM: New Ransomware Family Used As Fallback in Failed LockBit Attack\nhttps://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/3am-ransomware-lockbit'}
+- {'date': '2023-09', 'activity': 'Upstate New York nonprofit hospitals still facing issues after LockBit ransomware attack\nhttps://therecord.media/upstate-new-york-hospitals-ransomware-attack'}
+- {'date': '2023-10', 'activity': 'Freight giant Estes refuses to deliver ransom, says personal data opened and stolen\nhttps://www.theregister.com/2024/01/03/estes_ransomware/'}
+- {'date': '2023-10', 'activity': 'Boeing confirms cyberattack amid LockBit ransomware claims\nhttps://www.bleepingcomputer.com/news/security/boeing-confirms-cyberattack-amid-lockbit-ransomware-claims/\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-leaks-gigabytes-of-boeing-data/'}
+- {'date': '2023-10', 'activity': 'California community college Río Hondo dealing with cybersecurity incident\nhttps://therecord.media/california-college-rio-hondo-cyberattack'}
+- {'date': '2023-11', 'activity': 'Industrial and Commercial Bank of China dealing with LockBit ransomware attack\nhttps://therecord.media/icbc-dealing-with-ransomware-attack'}
+- {'date': '2023-11', 'activity': 'Egyptian E-Payment Vendor Recovering From LockBit Ransomware Attack\nhttps://www.darkreading.com/cyberattacks-data-breaches/fawry-recovering-from-lockbit-ransomware-attack-'}
+- {'date': '2023-11', 'activity': 'LockBit ransomware group assemble strike team to breach banks, law firms and governments\nhttps://doublepulsar.com/lockbit-ransomware-group-assemble-strike-team-to-breach-banks-law-firms-and-governments-4220580bfcee?gi=af98d89a956a'}
+- {'date': '2023-11', 'activity': 'Canadian government discloses data breach after contractor hacks\nhttps://www.bleepingcomputer.com/news/security/canadian-government-discloses-data-breach-after-contractor-hacks/'}
+- {'date': '2023-11', 'activity': 'Capital Health attack claimed by LockBit ransomware, risk of data leak\nhttps://www.bleepingcomputer.com/news/security/capital-health-attack-claimed-by-lockbit-ransomware-risk-of-data-leak/'}
+- {'date': '2023-11', 'activity': 'Infosys McCamish says LockBit stole data of 6 million people\nhttps://www.bleepingcomputer.com/news/security/infosys-mccamish-says-lockbit-stole-data-of-6-million-people/'}
+- {'date': '2023-12', 'activity': 'Shoe retailer Aldo says LockBit posting is related to system at franchise partner\nhttps://therecord.media/aldo-franchise-partner-lockbit-ransomware-posting'}
+- {'date': '2023-12', 'activity': 'LockBit ransomware now poaching BlackCat, NoEscape affiliates\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-now-poaching-blackcat-noescape-affiliates/'}
+- {'date': '2023-12', 'activity': 'The ransomware attack on Westpole is disrupting digital services for Italian public administration\nhttps://securityaffairs.com/156090/cyber-crime/westpole-ransomware-attack.html'}
+- {'date': '2023-12', 'activity': 'LockBit ransomware gang claims to have breached accountancy firm Xeinadin\nhttps://securityaffairs.com/156303/cyber-crime/lockbit-gang-xeinadin.html'}
+- {'date': '2023-12', 'activity': 'Lockbit ransomware disrupts emergency care at German hospitals\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-disrupts-emergency-care-at-german-hospitals/'}
+- {'date': '2023-12', 'activity': 'December cyberattack on Chicago community hospital claimed by LockBit gang\nhttps://therecord.media/ransomware-saint-anthony-hospital-chicago'}
+- {'date': '2024-01', 'activity': 'Taiwanese semiconductor company hit by ransomware attack\nhttps://therecord.media/foxsemicon-ransomware-attack-taiwan'}
+- {'date': '2024-01', 'activity': 'LockBit Ransomware Distributed via Word Files Disguised as Resumes\nhttps://asec.ahnlab.com/en/60633/'}
+- {'date': '2024-01', 'activity': 'Subway Puts a LockBit Investigation on the Menu\nhttps://www.darkreading.com/cyberattacks-data-breaches/subway-lockbit-investigation-on-menu'}
+- {'date': '2024-01', 'activity': 'California union confirms ransomware attack following LockBit claims\nhttps://therecord.media/california-union-lockbit-attack-ransomware'}
+- {'date': '2024-01', 'activity': 'LockBit Attempts to Stay Afloat With a New Version\nhttps://www.trendmicro.com/en_us/research/24/b/lockbit-attempts-to-stay-afloat-with-a-new-version.html'}
+- {'date': '2024-02', 'activity': 'LockBit claims ransomware attack on Fulton County, Georgia\nhttps://www.bleepingcomputer.com/news/security/lockbit-claims-ransomware-attack-on-fulton-county-georgia/\nhttps://krebsonsecurity.com/2024/02/fulton-county-security-experts-call-lockbits-bluff/'}
+- {'date': '2024-02', 'activity': 'Jacksonville Beach and other US municipalities report data breaches following cyberattacks\nhttps://therecord.media/jacksonville-beach-municipalities-hit-by-cyberattacks'}
+- {'date': '2024-02', 'activity': 'LockBit takes credit for February shutdown of South African pension fund\nhttps://therecord.media/lockbit-ransomware-takes-credit-for-south-african-pension-fund-attack'}
+- {'date': '2024-02', 'activity': 'LockBit ransomware returns, restores servers after police disruption\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-returns-restores-servers-after-police-disruption/\nhttps://www.bleepingcomputer.com/news/security/lockbit-ransomware-returns-to-attacks-with-new-encryptors-servers/'}
+- {'date': '2024-03', 'activity': "Ransomware Talent Surges to Akira After LockBit's Demise\nhttps://www.bankinfosecurity.com/ransomware-talent-surges-to-akira-after-lockbits-demise-a-24583"}
+- {'date': '2024-03', 'activity': 'Pharmaceutical development company investigating cyberattack after LockBit posting\nhttps://therecord.media/pharmaceutical-development-company-investigating-cyber-incident-lockbit'}
+- {'date': '2024-04', 'activity': 'DC city agency says LockBit claims tied to third-party attack\nhttps://therecord.media/dc-city-agency-ransomware-attack-lockbit'}
+- {'date': '2024-04', 'activity': 'French hospital CHC-SV refuses to pay LockBit extortion demand\nhttps://www.bleepingcomputer.com/news/security/french-hospital-chc-sv-refuses-to-pay-lockbit-extortion-demand/'}
+- {'date': '2024-04', 'activity': 'LockBit says they stole data in London Drugs ransomware attack\nhttps://www.bleepingcomputer.com/news/security/lockbit-says-they-stole-data-in-london-drugs-ransomware-attack/'}
+- {'date': '2024-05', 'activity': 'City of Wichita breach claimed by LockBit ransomware gang\nhttps://www.bleepingcomputer.com/news/security/city-of-wichita-breach-claimed-by-lockbit-ransomware-gang/'}
+- {'date': '2024-05', 'activity': 'New LockBit Black Campaign Observed\nhttps://www.cyber.nj.gov/Home/Components/News/News/1312/214?fsiteid=2&loadingmode=PreviewContent'}
+- {'date': '2024-06', 'activity': 'LockBit lied: Stolen data is from a bank, not US Federal Reserve\nhttps://www.bleepingcomputer.com/news/security/lockbit-lied-stolen-data-is-from-a-bank-not-us-federal-reserve/\nhttps://www.bleepingcomputer.com/news/security/affirm-says-cardholders-impacted-by-evolve-bank-data-breach/'}
+- {'date': '2024-06', 'activity': 'Toronto school board confirms students’ info stolen as LockBit claims breach\nhttps://therecord.media/toronto-school-district-board-ransomware'}
+- {'date': '2024-07', 'activity': 'LockBit group claims the hack of the Fairfield Memorial Hospital in the US\nhttps://securityaffairs.com/165162/cyber-crime/lockbit-ransomware-fairfield-memorial-hospital.html'}
+- {'date': '2024-12', 'activity': "Siberia's largest dairy plant reportedly disrupted with LockBit variant\nhttps://therecord.media/siberia-dairy-plant-cyberattack-lockbit-variant"}
+- {'date': '2025-02', 'activity': 'LockBit taunts FBI Director Kash Patel with alleged “Classified” leak threat\nhttps://securityaffairs.com/174639/cyber-crime/lockbit-taunts-fbi-director-kash-patel.html'}
+- {'date': '2025-04', 'activity': 'Physicians’ billing and revenue management firm hit by LockBit\nhttps://databreaches.net/2025/04/10/physicians-billing-and-revenue-management-firm-hit-by-lockbit/'}
+
+## Countries
+- [Unknown]
+
+## Sectors
+- Aviation
+- Defense
+- Energy
+- Financial
+- Healthcare
+- Transportation
+
+## References
+- https://www.bleepingcomputer.com/news/security/lockbit-ransomware-moves-quietly-on-the-network-strikes-fast/
+- https://s3.amazonaws.com/talos-intelligence-site/production/document_files/files/000/095/481/original/010421_LockBit_Interview.pdf
+- https://therecord.media/ransomware-diaries-undercover-with-the-leader-of-lockbit/
+- https://securityintelligence.com/articles/how-lockbit-changed-cybersecurity/
+- https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a
+- https://medium.com/@lcam/lighting-the-exfiltration-infrastructure-of-a-lockbit-affiliate-and-more-f57fbb7a4e79
+- https://analyst1.com/blog-negotiating-with-lockbit-uncovering-the-evolution-of-operations-and-newly-established-rules/
+- https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a
+- https://redsense.com/publications/lockbit-story-a-three-year-investigative-journey/
+- https://www.bleepingcomputer.com/news/security/lockbit-ransomware-gang-has-over-110-million-in-unspent-bitcoin/
+- https://www.resecurity.com/blog/article/lockbit-30s-bungled-comeback-highlights-the-undying-risk-of-torrent-based-data-leakage
+- https://blog.talosintelligence.com/ransomware-affiliate-model/
+- https://therecord.media/after-lockbit-takedown-its-purported-leader-vows-to-hack-on
+- https://www.trendmicro.com/en_us/research/24/d/operation-cronos-aftermath.html
+- https://www.trellix.com/blogs/research/the-lockbits-attempt-to-stay-relevant-its-imposters-and-new-opportunistic-ransomware-groups/
+
+## Graph Relationships
+- USES -> tool: `3am`
+- USES -> tool: `crackmapexec`
+- USES -> tool: `empireproject`
+- USES -> tool: `lockbit`
+- USES -> tool: `mimikatz`
+- USES -> tool: `psexec`
+- RELATED_TO -> operation: `date-2020-05-activity-lockbit-ransomware-self-spreads-to-quickly-encrypt-225-system-dbc97d27cdaf`
+- RELATED_TO -> operation: `date-2020-08-activity-interpol-lockbit-ransomware-attacks-affecting-american-smbs-n-fd79958af6c3`
+- RELATED_TO -> operation: `date-2020-09-activity-lockbit-ransomware-launches-data-leak-site-to-double-extort-v-71a52f2fe6e9`
+- RELATED_TO -> operation: `date-2020-12-activity-ransomware-hits-helicopter-maker-kopter-nhttps-www-zdnet-com-975049d73c82`
+- RELATED_TO -> operation: `date-2021-04-activity-uk-rail-network-merseyrail-likely-hit-by-lockbit-ransomware-n-89d6743d9f66`
+- RELATED_TO -> operation: `date-2021-06-activity-lockbit-resurfaces-with-version-2-0-ransomware-detections-in-d3cca0aa76ef`
+- RELATED_TO -> operation: `date-2021-08-activity-energy-group-erg-reports-minor-disruptions-after-ransomware-a-cf8362de9f90`
+- RELATED_TO -> operation: `date-2021-08-activity-lockbit-ransomware-recruiting-insiders-to-breach-corporate-ne-e15f24ecc35b`
+- RELATED_TO -> operation: `date-2021-08-activity-lockbit-2-0-ransomware-incidents-in-australia-nhttps-www-cybe-d3517a4147c4`
+- RELATED_TO -> operation: `date-2021-08-activity-accenture-confirms-hack-after-lockbit-ransomware-data-leak-th-c23575d84bd7`
+- RELATED_TO -> operation: `date-2021-08-activity-lockbit-ransomware-wants-to-hire-your-employees-nhttps-www-cy-c335bab4b5b2`
+- RELATED_TO -> operation: `date-2021-08-activity-bangkok-air-confirms-passenger-pii-leak-after-ransomware-atta-b54f86cd4e0e`
+- RELATED_TO -> operation: `date-2021-09-activity-lockbit-2-0-ransomware-attacks-surge-after-successful-affilia-6a1cf0a0dd74`
+- RELATED_TO -> operation: `date-2021-10-activity-lockbit-2-0-ransomware-hit-israeli-defense-firm-e-m-i-t-aviat-2b83354c01f8`
+- RELATED_TO -> operation: `date-2021-11-activity-blackmatter-ransomware-moves-victims-to-lockbit-after-shutdow-70596de47f69`
+- RELATED_TO -> operation: `date-2022-01-activity-infamous-ransomware-group-claims-it-hacked-france-s-justice-m-379dc97e8b0c`
+- RELATED_TO -> operation: `date-2022-01-activity-lockbit-ransomware-gang-claims-paybito-crypto-exchange-as-new-951a61212706`
+- RELATED_TO -> operation: `date-2022-02-activity-bridgestone-americas-confirms-ransomware-attack-lockbit-leaks-fb8c3db53355`
+- RELATED_TO -> operation: `date-2022-02-activity-russia-linked-lockbit-gang-attacks-an-msp-and-two-manufacture-437be9345331`
+- RELATED_TO -> operation: `date-2022-03-activity-rail-giant-wabtec-discloses-data-breach-after-lockbit-ransomw-49830633426c`
+- RELATED_TO -> operation: `date-2022-04-activity-rio-de-janeiro-finance-department-hit-with-lockbit-ransomware-fb28b5c4201a`
+- RELATED_TO -> operation: `date-2022-04-activity-lockbit-hive-and-blackcat-attack-automotive-supplier-in-tripl-e5fcbab70f40`
+- RELATED_TO -> operation: `date-2022-05-activity-lockbit-2-0-posted-a-notice-to-the-dark-web-portal-it-uses-to-970082def14f`
+- RELATED_TO -> operation: `date-2022-05-activity-canadian-fighter-jet-training-company-investigating-ransomwar-2cf7c26e6647`
+- RELATED_TO -> operation: `date-2022-05-activity-foxconn-confirms-ransomware-attack-disrupted-production-in-me-72c73f323c40`
+- RELATED_TO -> operation: `date-2022-06-activity-mandiant-no-evidence-we-were-hacked-by-lockbit-ransomware-nht-c2bf73d56083`
+- RELATED_TO -> operation: `date-2022-06-activity-lockbit-ransomware-disguised-as-copyright-claim-e-mail-being-e82c72e221dd`
+- RELATED_TO -> operation: `date-2022-06-activity-lockbit-claims-ransomware-attack-on-security-giant-entrust-le-fed6680ee164`
+- RELATED_TO -> operation: `date-2022-06-activity-lockbit-3-0-introduces-the-first-ransomware-bug-bounty-progra-49980e64cfc0`
+- RELATED_TO -> operation: `date-2022-07-activity-french-telecom-company-la-poste-mobile-struggling-to-recover-8553b78b3918`
+- RELATED_TO -> operation: `date-2022-07-activity-ransomware-gang-now-lets-you-search-their-stolen-data-nhttps-a88f08368e41`
+- RELATED_TO -> operation: `date-2022-07-activity-lockbit-claims-ransomware-attack-on-italian-tax-agency-nhttps-bd6e5ff43778`
+- RELATED_TO -> operation: `date-2022-07-activity-the-prolific-lockbit-ransomware-gang-appears-to-have-claimed-eb8084042176`
+- RELATED_TO -> operation: `date-2022-08-activity-lockbit-ransomware-gang-gets-aggressive-with-triple-extortion-07ef94a62d1d`
+- RELATED_TO -> operation: `date-2022-09-activity-lockbit-updates-leak-site-with-post-about-sud-francilien-hosp-54486306780e`
+- RELATED_TO -> operation: `date-2022-09-activity-virginia-county-confirms-personal-information-stolen-in-ranso-70c55f871088`
+- RELATED_TO -> operation: `date-2022-10-activity-microsoft-exchange-servers-hacked-to-deploy-lockbit-ransomwar-c2a493cdeec6`
+- RELATED_TO -> operation: `date-2022-10-activity-japanese-tech-firm-oomiya-hit-by-lockbit-3-0-multiple-supply-f771f09409c2`
+- RELATED_TO -> operation: `date-2022-10-activity-pendragon-car-dealer-refuses-60-million-lockbit-ransomware-de-44e47c97ec97`
+- RELATED_TO -> operation: `date-2022-11-activity-lockbit-ransomware-claims-attack-on-continental-automotive-gi-35b6d8497d82`
+- RELATED_TO -> operation: `date-2022-11-activity-lockbit-3-0-gang-claims-to-have-stolen-data-from-kearney-comp-6a2bb78bd699`
+- RELATED_TO -> operation: `date-2022-11-activity-lockbit-3-0-says-it-s-holding-a-canadian-city-for-ransom-nhtt-e8bd5a2f0a0f`
+- RELATED_TO -> operation: `date-2022-11-activity-lockbit-takes-credit-for-november-ransomware-attack-on-sacram-53437e1eae20`
+- RELATED_TO -> operation: `date-2022-12-activity-lockbit-claims-attack-on-california-s-department-of-finance-n-8bdc04509453`
+- RELATED_TO -> operation: `date-2022-12-activity-lockbit-ransomware-used-in-attack-on-ohio-town-s-court-police-adcc5d486d5e`
+- RELATED_TO -> operation: `date-2022-12-activity-port-of-lisbon-website-still-down-as-lockbit-gang-claims-cybe-def1b92f2d05`
+- RELATED_TO -> operation: `date-2022-12-activity-lockbit-3-0-gives-sick-kids-free-decryptor-claims-to-ban-part-9720a0e9c8aa`
+- RELATED_TO -> operation: `date-2022-12-activity-los-angeles-housing-authority-hit-by-lockbit-nhttps-www-datab-3b2ee19e915d`
+- RELATED_TO -> operation: `date-2023-01-activity-lockbit-ransomware-gang-claims-royal-mail-cyberattack-nhttps-a14b2c923384`
+- RELATED_TO -> operation: `date-2023-01-activity-lockbit-ransomware-goes-green-uses-new-conti-based-encryptor-f9490b8345c7`
+- RELATED_TO -> operation: `date-2023-02-activity-lockbit-gang-takes-credit-for-attack-on-water-utility-in-port-ed7fe6e0910f`
+- RELATED_TO -> operation: `date-2023-02-activity-washington-state-public-bus-system-confirms-ransomware-attack-7bc072167140`
+- RELATED_TO -> operation: `date-2023-02-activity-lockbit-ransomware-gang-now-also-claims-city-of-oakland-breac-257ed3763d37`
+- RELATED_TO -> operation: `date-2023-02-activity-lockbit-green-and-phishing-that-targets-organizations-nhttps-2d8a321677c3`
+- RELATED_TO -> operation: `date-2023-03-activity-lockbit-brags-we-ll-leak-thousands-of-spacex-blueprints-stole-a4202f464699`
+- RELATED_TO -> operation: `date-2023-03-activity-lockbit-ransomware-claims-essendant-attack-company-says-netwo-c8b21ee160b5`
+- RELATED_TO -> operation: `date-2023-03-activity-data-stolen-from-florida-sheriff-s-office-leaked-by-lockbit-r-4acbb26cf309`
+- RELATED_TO -> operation: `date-2023-03-activity-lockbit-leaks-data-stolen-from-the-south-korean-national-tax-184f5fe86fd8`
+- RELATED_TO -> operation: `date-2023-04-activity-darktrace-investigation-found-no-evidence-of-lockbit-breach-n-b16fccb4cac9`
+- RELATED_TO -> operation: `date-2023-04-activity-lockbit-ransomware-encryptors-found-targeting-mac-devices-nht-dc1b7bd342ad`
+- RELATED_TO -> operation: `date-2023-04-activity-microsoft-clop-and-lockbit-ransomware-behind-papercut-server-6ce7474b64f3`
+- RELATED_TO -> operation: `date-2023-04-activity-lockbit-3-0-leaks-600-gbs-of-data-stolen-from-indian-lender-n-25a73edc09cd`
+- RELATED_TO -> operation: `date-2023-04-activity-royal-dutch-football-association-says-hackers-stole-employee-71eabddf4a87`
+- RELATED_TO -> operation: `date-2023-05-activity-lockbit-leaks-1-5tb-of-data-stolen-from-indonesia-s-bsi-bank-2c55693bc8c9`
+- RELATED_TO -> operation: `date-2023-05-activity-kyocera-avx-says-ransomware-attack-impacted-39-000-individual-78accd68c4f0`
+- RELATED_TO -> operation: `date-2023-06-activity-zipper-giant-ykk-confirms-cyberattack-targeted-u-s-networks-n-3bae156f7e18`
+- RELATED_TO -> operation: `date-2023-06-activity-tsmc-denies-lockbit-hack-as-ransomware-gang-demands-70-millio-dee0795e0235`
+- RELATED_TO -> operation: `date-2023-07-activity-wisconsin-county-dealing-with-catastrophic-software-failure-c-c395a8a5ad03`
+- RELATED_TO -> operation: `date-2023-07-activity-russia-linked-cybercriminals-target-school-for-children-with-6cba9c14b341`
+- RELATED_TO -> operation: `date-2023-08-activity-the-lockbit-ransomware-group-threatens-to-leak-medical-data-o-5adbeee8d9cb`
+- RELATED_TO -> operation: `date-2023-08-activity-sensitive-data-about-uk-military-sites-potentially-leaked-by-d4b0cee3a6cf`
+- RELATED_TO -> operation: `date-2023-08-activity-california-city-investigating-data-theft-after-ransomware-gro-b12db91a162d`
+- RELATED_TO -> operation: `date-2023-08-activity-siemens-healthineers-responds-to-alleged-data-theft-by-lockbi-d47795b4c3a2`
+- RELATED_TO -> operation: `date-2023-08-activity-spain-warns-of-lockbit-locker-ransomware-phishing-attacks-nht-aadc8e434744`
+- RELATED_TO -> operation: `date-2023-08-activity-montreal-electricity-organization-latest-victim-in-lockbit-ra-f704c317779e`
+- RELATED_TO -> operation: `date-2023-08-activity-the-lockbit-ransomware-gang-claims-to-have-breached-the-commi-3f983ba1f3d9`
+- RELATED_TO -> operation: `date-2023-08-activity-under-siege-rapid7-observed-exploitation-of-cisco-asa-ssl-vpn-4fc0d1624876`
+- RELATED_TO -> operation: `date-2023-09-activity-cdw-data-to-be-leaked-next-week-after-negotiations-with-lockb-8d037a644f0e`
+- RELATED_TO -> operation: `date-2023-09-activity-alleged-lockbit-attack-shuts-down-city-networks-in-seville-nh-fe5747db896f`
+- RELATED_TO -> operation: `date-2023-09-activity-virginia-school-district-open-despite-lockbit-ransomware-atta-b8057f5e49e2`
+- RELATED_TO -> operation: `date-2023-09-activity-3am-new-ransomware-family-used-as-fallback-in-failed-lockbit-69add922b5ef`
+- RELATED_TO -> operation: `date-2023-09-activity-upstate-new-york-nonprofit-hospitals-still-facing-issues-afte-bde2ea2a352b`
+- RELATED_TO -> operation: `date-2023-10-activity-freight-giant-estes-refuses-to-deliver-ransom-says-personal-d-0eadfeb1d13a`
+- RELATED_TO -> operation: `date-2023-10-activity-boeing-confirms-cyberattack-amid-lockbit-ransomware-claims-nh-812de0752834`
+- RELATED_TO -> operation: `date-2023-10-activity-california-community-college-r-o-hondo-dealing-with-cybersecu-eaa6120861e8`
+- RELATED_TO -> operation: `date-2023-11-activity-industrial-and-commercial-bank-of-china-dealing-with-lockbit-d0078ba1c2ad`
+- RELATED_TO -> operation: `date-2023-11-activity-egyptian-e-payment-vendor-recovering-from-lockbit-ransomware-d342f70a2798`
+- RELATED_TO -> operation: `date-2023-11-activity-lockbit-ransomware-group-assemble-strike-team-to-breach-banks-7f3cd6064421`
+- RELATED_TO -> operation: `date-2023-11-activity-canadian-government-discloses-data-breach-after-contractor-ha-7f62a3a236f5`
+- RELATED_TO -> operation: `date-2023-11-activity-capital-health-attack-claimed-by-lockbit-ransomware-risk-of-d-01e1afde4e5d`
+- RELATED_TO -> operation: `date-2023-11-activity-infosys-mccamish-says-lockbit-stole-data-of-6-million-people-cfc0246d9981`
+- RELATED_TO -> operation: `date-2023-12-activity-shoe-retailer-aldo-says-lockbit-posting-is-related-to-system-7a0f9d190742`
+- RELATED_TO -> operation: `date-2023-12-activity-lockbit-ransomware-now-poaching-blackcat-noescape-affiliates-6bbec8040de4`
+- RELATED_TO -> operation: `date-2023-12-activity-the-ransomware-attack-on-westpole-is-disrupting-digital-servi-43731d1f5fb8`
+- RELATED_TO -> operation: `date-2023-12-activity-lockbit-ransomware-gang-claims-to-have-breached-accountancy-f-23fe5f01aa50`
+- RELATED_TO -> operation: `date-2023-12-activity-lockbit-ransomware-disrupts-emergency-care-at-german-hospital-15a59e3fccfe`
+- RELATED_TO -> operation: `date-2023-12-activity-december-cyberattack-on-chicago-community-hospital-claimed-by-db61e112d67e`
+- RELATED_TO -> operation: `date-2024-01-activity-taiwanese-semiconductor-company-hit-by-ransomware-attack-nhtt-acd2210534b5`
+- RELATED_TO -> operation: `date-2024-01-activity-lockbit-ransomware-distributed-via-word-files-disguised-as-re-4baf1d71a323`
+- RELATED_TO -> operation: `date-2024-01-activity-subway-puts-a-lockbit-investigation-on-the-menu-nhttps-www-da-df44a2bd61e2`
+- RELATED_TO -> operation: `date-2024-01-activity-california-union-confirms-ransomware-attack-following-lockbit-dd1a60bd3b0a`
+- RELATED_TO -> operation: `date-2024-01-activity-lockbit-attempts-to-stay-afloat-with-a-new-version-nhttps-www-7a48565f0111`
+- RELATED_TO -> operation: `date-2024-02-activity-lockbit-claims-ransomware-attack-on-fulton-county-georgia-nht-92621a819502`
+- RELATED_TO -> operation: `date-2024-02-activity-jacksonville-beach-and-other-us-municipalities-report-data-br-f7e6e18f6cef`
+- RELATED_TO -> operation: `date-2024-02-activity-lockbit-takes-credit-for-february-shutdown-of-south-african-p-d90c6a8b3b49`
+- RELATED_TO -> operation: `date-2024-02-activity-lockbit-ransomware-returns-restores-servers-after-police-disr-1512ee2221a9`
+- RELATED_TO -> operation: `date-2024-03-activity-ransomware-talent-surges-to-akira-after-lockbit-s-demise-nhtt-273706b481a0`
+- RELATED_TO -> operation: `date-2024-03-activity-pharmaceutical-development-company-investigating-cyberattack-31b0c9e424a4`
+- RELATED_TO -> operation: `date-2024-04-activity-dc-city-agency-says-lockbit-claims-tied-to-third-party-attack-60b123473d57`
+- RELATED_TO -> operation: `date-2024-04-activity-french-hospital-chc-sv-refuses-to-pay-lockbit-extortion-deman-f54ea56edf42`
+- RELATED_TO -> operation: `date-2024-04-activity-lockbit-says-they-stole-data-in-london-drugs-ransomware-attac-0004018355ad`
+- RELATED_TO -> operation: `date-2024-05-activity-city-of-wichita-breach-claimed-by-lockbit-ransomware-gang-nht-b0dbf165b55d`
+- RELATED_TO -> operation: `date-2024-05-activity-new-lockbit-black-campaign-observed-nhttps-www-cyber-nj-gov-h-6f00e11dab7b`
+- RELATED_TO -> operation: `date-2024-06-activity-lockbit-lied-stolen-data-is-from-a-bank-not-us-federal-reserv-e5834a15b689`
+- RELATED_TO -> operation: `date-2024-06-activity-toronto-school-board-confirms-students-info-stolen-as-lockbit-32e3fe09b162`
+- RELATED_TO -> operation: `date-2024-07-activity-lockbit-group-claims-the-hack-of-the-fairfield-memorial-hospi-fc8f8b47e682`
+- RELATED_TO -> operation: `date-2024-12-activity-siberia-s-largest-dairy-plant-reportedly-disrupted-with-lockb-c63787add0a8`
+- RELATED_TO -> operation: `date-2025-02-activity-lockbit-taunts-fbi-director-kash-patel-with-alleged-classifie-a3edc91a9342`
+- RELATED_TO -> operation: `date-2025-04-activity-physicians-billing-and-revenue-management-firm-hit-by-lockbit-7d4a1684d392`
+- TARGETS -> sector: `aviation`
+- TARGETS -> sector: `defense`
+- TARGETS -> sector: `energy`
+- TARGETS -> sector: `financial`
+- TARGETS -> sector: `healthcare`
+- TARGETS -> sector: `transportation`
+- OPERATES_IN -> country: `unknown`
+
